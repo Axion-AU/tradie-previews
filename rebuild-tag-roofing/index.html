@@ -146,6 +146,9 @@
   .part.on .line-shape{stroke:var(--ochre-bright)}
   .part .flash-frame{fill:#fdf3e2;stroke:var(--teal-dark);stroke-width:3}
   .part.on .flash-frame{fill:var(--ochre-bright)}
+  @media (max-width:640px){
+    .part .num{transform-box:fill-box;transform-origin:center;transform:scale(1.9)}
+  }
   /* parts list */
   section{padding:2.2rem 0}
   .section-intro{max-width:42rem;margin:0 0 1.2rem;color:var(--muted)}
@@ -267,7 +270,7 @@
       <div>
         <p class="eyebrow">Roof installations, repairs and maintenance</p>
         <h1>Ringwood roofs, fixed and kept in good order</h1>
-        <p class="lede">TAG Roofing is based in Ringwood. We install roofs, repair the parts that let water in, and maintain roofs so small problems stay small.</p>
+        <p class="lede">TAG Roofing is based in Ringwood. We install roofs, repair the parts that let water in, and maintain roofs.</p>
         <div class="hero-ctas">
           <a class="btn primary" href="tel:+61398707751">Call (03) 9870 7751</a>
           <a class="btn plain" href="#parts">Learn the parts of your roof</a>
@@ -334,7 +337,7 @@
           <button type="button" class="part-btn" data-part="ridge" aria-pressed="true">
             <span class="n" aria-hidden="true">1</span>
             <span><strong>Ridge cap</strong>
-            <span class="desc">The cap along the very top of the roof, where the two sides meet. Rain hits it first and wind tries to lift it.</span>
+            <span class="desc">The cap along the very top of the roof, where the two sides meet.</span>
             <span class="tag">When it fails: leaks at the top, bedding and pointing work loose</span></span>
           </button>
         </li>
@@ -386,11 +389,11 @@
   <section class="services" aria-labelledby="services-h">
     <div class="wrap">
       <h2 id="services-h">What TAG Roofing does</h2>
-      <p class="section-intro">Three kinds of work, listed by TAG Roofing in Ringwood. If you are not sure which one you need, the self-check below will help you describe the problem either way.</p>
+      <p class="section-intro">Three kinds of work: installations, repairs and maintenance. If you are not sure which one you need, the self-check below will help you describe the problem either way.</p>
 
       <div class="service-row">
         <h3>Installations</h3>
-        <p>A new roof fitted to a building, or a roof surface replaced. New work covers the ridge cap, the roof surface, the valleys and the flashing at joins, finished with guttering along the eaves to carry water away.</p>
+        <p>A new roof fitted to a building, or a roof surface replaced.</p>
         <p class="parts-line"><strong>Parts covered:</strong> 1 Ridge cap, 2 Roof surface, 3 Valley, 4 Flashing, 5 Gutter</p>
       </div>
       <div class="service-row">
@@ -400,7 +403,7 @@
       </div>
       <div class="service-row">
         <h3>Maintenance</h3>
-        <p>Regular checks of the ridge cap, roof surface, valleys, flashing, gutter and downpipes. Leaves and debris cleared from valleys and gutters, anything cracked, rusty or loose picked up early while it is still a small job.</p>
+        <p>Regular checks of the ridge cap, roof surface, valleys, flashing, gutter and downpipes. Anything cracked, rusty or loose is picked up early while it is still a small job.</p>
         <p class="parts-line"><strong>Parts covered:</strong> 1 to 6, the whole roof</p>
       </div>
     </div>
@@ -412,6 +415,7 @@
       <p class="section-intro">Answer five questions about what you can see from the ground, from a window, or inside the house. You do not need to climb on the roof. At the end you get a short summary you can read out on the phone or send to us by email.</p>
 
       <div class="check-card">
+        <noscript><p class="check-warn">The self-check needs JavaScript. You can ring (03) 9870 7751 and tell us what you have noticed, where it shows, and when it happens.</p></noscript>
         <p class="check-progress" id="checkProgress">Question 1 of 5</p>
         <div class="check-bar" aria-hidden="true"><span id="checkBarFill"></span></div>
 
@@ -426,7 +430,7 @@
             </div>
           </fieldset>
 
-          <fieldset class="check-step" data-step="1" hidden>
+          <fieldset class="check-step" data-step="1">
             <legend>Does water come in during rain?</legend>
             <p class="q-help">Drips, damp spots that get worse in wet weather, or water you can hear in the roof space.</p>
             <div class="choices">
@@ -436,7 +440,7 @@
             </div>
           </fieldset>
 
-          <fieldset class="check-step" data-step="2" hidden>
+          <fieldset class="check-step" data-step="2">
             <legend>Can you see cracked, slipped or rusty roofing?</legend>
             <p class="q-help">From the street or the yard: broken tiles, sheets with rust showing, or roofing that has moved out of line.</p>
             <div class="choices">
@@ -446,7 +450,7 @@
             </div>
           </fieldset>
 
-          <fieldset class="check-step" data-step="3" hidden>
+          <fieldset class="check-step" data-step="3">
             <legend>Do the gutters overflow or hold water?</legend>
             <p class="q-help">Water spilling over the edge in rain, or gutters that stay full days later, can mean a blockage or a sag.</p>
             <div class="choices">
@@ -456,7 +460,7 @@
             </div>
           </fieldset>
 
-          <fieldset class="check-step" data-step="4" hidden>
+          <fieldset class="check-step" data-step="4">
             <legend>When was the roof last looked at?</legend>
             <p class="q-help">A quick check every so often picks up a cracked tile or a blocked valley before it lets water in.</p>
             <div class="choices">
@@ -469,7 +473,7 @@
           <div class="check-nav">
             <button type="button" class="btn plain" id="checkBack" hidden>Back</button>
             <span class="spacer"></span>
-            <button type="button" class="btn primary" id="checkNext" disabled>Next question</button>
+            <button type="button" class="btn primary" id="checkNext">Next question</button>
           </div>
           <p class="copy-status" id="checkMsg" role="status"></p>
         </form>
@@ -498,7 +502,7 @@
         <ul class="prompt-list">
           <li><strong>What you have noticed</strong> A drip, a stain, overflowing gutters, or simply that nobody has looked at the roof for years. Plain words are fine.</li>
           <li><strong>Where it shows</strong> Which room the stain is in, which side of the house the gutter overflows on, or which part of the diagram above looks like the problem.</li>
-          <li><strong>When it happens</strong> Only in heavy rain, every time it rains, or all the time. Timing is often the clue that narrows it down.</li>
+          <li><strong>When it happens</strong> Only in heavy rain, every time it rains, or all the time.</li>
         </ul>
         <div class="contact-card">
           <h3>TAG Roofing, Ringwood</h3>
@@ -507,7 +511,7 @@
           </address>
           <p>Phone <a href="tel:+61398707751">(03) 9870 7751</a></p>
           <p>Email <a href="mailto:admin@tagroofing.com.au">admin@tagroofing.com.au</a></p>
-          <p>Work listed: roof installations, repairs and maintenance.</p>
+          <p>Roof installations, repairs and maintenance.</p>
           <a class="btn primary" href="tel:+61398707751">Call (03) 9870 7751</a>
         </div>
       </div>
@@ -680,6 +684,7 @@
     showStep(0);
   });
 
+  steps.forEach(function(s, idx){ s.hidden = idx !== 0; });
   refreshNext();
 })();
 </script>
