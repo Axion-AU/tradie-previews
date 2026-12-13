@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumber Roxburgh Park | The Drip Doctors | Open 24 hours</title>
+<meta name="description" content="The Drip Doctors, Roxburgh Park. Blocked drains, burst pipes, gas repairs and hot water work. Open 24 hours. Call 0403 769 865.">
+<meta name="theme-color" content="#0b2e4a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "The Drip Doctors",
+  "telephone": "+61403769865",
+  "email": "info@thedripdoctors.com.au",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Roxburgh Park",
+    "addressRegion": "VIC",
+    "postalCode": "3064",
+    "addressCountry": "AU"
+  },
+  "areaServed": [
+    "Roxburgh Park VIC 3064",
+    "Craigieburn VIC",
+    "Greenvale VIC",
+    "Epping VIC",
+    "Somerton VIC",
+    "Campbellfield VIC",
+    "Meadow Heights VIC",
+    "Coolaroo VIC",
+    "Yuroke VIC",
+    "Donnybrook VIC",
+    "Mickleham VIC"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Plumbing services",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blocked Drains" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst Pipes" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Plumbing" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gas Repairs" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Leaking Taps" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hot Water System Installations" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hot Water System Repairs" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hot Water System Servicing" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "LPG System Replacements" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Toilet Repairs" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tap Repairs" } }
+    ]
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#0e2233;
+    --navy:#0b2e4a;
+    --navy-2:#103a5c;
+    --blue:#0b6fa4;
+    --blue-bright:#7fc4e8;
+    --paper:#f8f6f1;
+    --card:#ffffff;
+    --line:#d9e0e5;
+    --call:#b63a17;
+    --call-dark:#9a2f11;
+    --muted:#43586a;
+    --on-navy:#ffffff;
+    --on-navy-soft:#dcebf5;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none !important} }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:1.125rem;
+    line-height:1.55;
+  }
+  a{color:var(--blue)}
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+    outline:3px solid var(--call);
+    outline-offset:3px;
+    border-radius:4px;
+  }
+  .skip{
+    position:absolute; left:1rem; top:-4rem; z-index:20;
+    background:var(--ink); color:#fff; padding:.8rem 1.1rem; border-radius:0 0 10px 10px;
+    font-weight:700; text-decoration:none;
+  }
+  .skip:focus{top:0}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 1.25rem}
+
+  /* Plain header strip: logo + phone as text. Not sticky. */
+  .topbar{background:#fff; border-bottom:1px solid var(--line)}
+  .topbar-inner{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.7rem 0}
+  .topbar img.logo{display:block; width:148px; height:auto}
+  .topbar-phone{font-family:Archivo, sans-serif; font-weight:800; font-size:1.15rem; text-decoration:none; color:var(--ink); white-space:nowrap}
+  .topbar-phone:hover{color:var(--blue)}
+  .topbar-note{margin:0; width:100%; text-align:right; font-size:.95rem; color:var(--muted)}
+  @media (max-width:560px){
+    .topbar img.logo{width:112px}
+    .topbar-phone{font-size:1rem}
+  }
+
+  /* Hero: one full-width dark panel, no columns. */
+  .hero{background:var(--navy); color:var(--on-navy)}
+  .hero-inner{padding:3rem 1.25rem 2.6rem}
+  .hero h1{
+    font-family:Archivo, sans-serif; font-weight:800;
+    font-size:clamp(2.3rem, 6vw, 3.6rem); line-height:1.08; margin:0 0 1rem; max-width:16ch;
+  }
+  .hero p.lede{font-size:clamp(1.15rem, 2.4vw, 1.35rem); color:var(--on-navy-soft); margin:0 0 1.6rem; max-width:38em}
+  .hero-phone{
+    font-family:Archivo, sans-serif; font-weight:800; letter-spacing:.01em;
+    font-size:clamp(2rem, 7vw, 3.2rem); line-height:1.1; margin:0 0 1.2rem; color:#fff; text-decoration:none; display:inline-block;
+  }
+  .hero-phone:hover{text-decoration:underline; text-underline-offset:.12em}
+  .call-btn{
+    display:flex; align-items:center; justify-content:center; gap:.6rem;
+    min-height:72px; padding:1rem 1.5rem; border-radius:var(--radius);
+    background:var(--call); color:#fff; font-family:Archivo, sans-serif; font-weight:800;
+    font-size:1.3rem; text-decoration:none; text-align:center;
+  }
+  .call-btn:hover{background:var(--call-dark)}
+  .call-btn svg{flex:0 0 auto}
+  @media (min-width:760px){ .call-btn{display:inline-flex; padding:1rem 2rem} }
+  .hero-note{margin:1rem 0 0; color:var(--on-navy-soft); font-size:1rem}
+  .hero-note strong{color:#fff}
+  .hero-services{margin:2rem 0 0; padding-top:1.1rem; border-top:1px solid #2b4d6b; color:var(--on-navy-soft); font-family:Archivo, sans-serif; font-weight:600; font-size:1rem; letter-spacing:.01em}
+  .hero-services span{white-space:normal}
+  .hero-services .dot{color:var(--blue-bright); padding:0 .45rem}
+
+  section{padding:2.8rem 0}
+  h2{
+    font-family:Archivo, sans-serif; font-weight:800;
+    font-size:clamp(1.7rem, 4vw, 2.3rem); line-height:1.15; margin:0 0 .8rem;
+  }
+  .section-lede{color:var(--muted); margin:0 0 1.8rem; max-width:42em}
+
+  /* Symptom router */
+  .router-grid{display:grid; gap:1rem; grid-template-columns:1fr}
+  @media (min-width:760px){ .router-grid{grid-template-columns:1fr 1fr} }
+  .symptom{
+    background:var(--card); border:1px solid var(--line); border-left:8px solid var(--blue);
+    border-radius:var(--radius); padding:1.3rem 1.3rem 1.1rem;
+    display:flex; flex-direction:column;
+  }
+  .symptom h3{font-family:Archivo, sans-serif; font-weight:700; font-size:1.35rem; margin:.2rem 0 .5rem; display:flex; align-items:center; gap:.6rem}
+  .symptom p{margin:0 0 1.1rem; color:var(--muted)}
+  .symptom .call-link{
+    margin-top:auto;
+    display:flex; align-items:center; justify-content:center; min-height:60px;
+    background:var(--call); color:#fff; border-radius:10px;
+    font-family:Archivo, sans-serif; font-weight:700; font-size:1.1rem; text-decoration:none; padding:.8rem 1rem; text-align:center;
+  }
+  .symptom .call-link:hover{background:var(--call-dark)}
+  .router-note{margin:1.2rem 0 0; color:var(--ink)}
+  .icon{flex:0 0 auto; color:var(--blue)}
+
+  /* Services: plain hairline list, not numbered modules */
+  .services{background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+  .service-list{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr; gap:0}
+  @media (min-width:820px){ .service-list{grid-template-columns:1fr 1fr; column-gap:3rem} }
+  .service-list li{border-top:1px solid var(--line); padding:1rem 0 .9rem}
+  .service-list li:nth-child(-n+2){border-top:none}
+  @media (max-width:819px){ .service-list li:nth-child(2){border-top:1px solid var(--line)} }
+  .service-list .name{font-family:Archivo, sans-serif; font-weight:700; font-size:1.15rem; display:block}
+  .service-list .note{color:var(--muted); display:block; margin-top:.15rem}
+  .services-foot{margin:1.4rem 0 0; color:var(--muted)}
+  .services-foot strong{color:var(--ink)}
+
+  /* Areas */
+  .area-chips{list-style:none; margin:0 0 1rem; padding:0; display:flex; flex-wrap:wrap; gap:.55rem}
+  .area-chips li{
+    background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:.5rem .95rem; font-weight:600; min-height:44px; display:flex; align-items:center;
+  }
+  .areas-note{color:var(--muted); margin:0}
+
+  /* What to tell us */
+  .tell-us{background:var(--navy); color:var(--on-navy)}
+  .tell-us h2{color:#fff}
+  .tell-us .section-lede{color:var(--on-navy-soft)}
+  .tell-list{list-style:none; margin:0; padding:0; display:grid; gap:1rem; grid-template-columns:1fr}
+  @media (min-width:760px){ .tell-list{grid-template-columns:1fr 1fr} }
+  .tell-list li{background:var(--navy-2); border-radius:var(--radius); padding:1.1rem 1.2rem}
+  .tell-list .t{font-family:Archivo, sans-serif; font-weight:700; display:block; margin-bottom:.25rem; color:#fff}
+  .tell-list .d{color:var(--on-navy-soft)}
+
+  /* Form mock with mailto fallback */
+  .form-panel{background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:1.6rem}
+  @media (min-width:760px){ .form-panel{padding:2rem} }
+  .form-grid{display:grid; gap:1.1rem; grid-template-columns:1fr}
+  @media (min-width:760px){ .form-grid{grid-template-columns:1fr 1fr} .field-wide{grid-column:1 / -1} }
+  label{display:block; font-weight:700; margin-bottom:.35rem}
+  .hint{font-weight:400; color:var(--muted); font-size:.95rem}
+  input, select, textarea{
+    width:100%; min-height:54px; padding:.75rem .9rem;
+    border:2px solid #9db2c0; border-radius:10px; font:inherit; background:#fff; color:var(--ink);
+  }
+  textarea{min-height:130px; resize:vertical}
+  .submit-btn{
+    display:flex; align-items:center; justify-content:center; min-height:64px; width:100%;
+    background:var(--navy); color:#fff; border:none; border-radius:var(--radius);
+    font-family:Archivo, sans-serif; font-weight:800; font-size:1.2rem; cursor:pointer; padding:1rem 1.5rem;
+  }
+  .submit-btn:hover{background:var(--navy-2)}
+  .form-note{color:var(--muted); margin:1rem 0 0}
+  .form-call{
+    margin-top:1.4rem; padding-top:1.2rem; border-top:1px solid var(--line);
+    display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center;
+  }
+
+  footer{background:var(--ink); color:#e6eef4; padding:2.2rem 0 2.6rem}
+  footer .foot-name{font-family:Archivo, sans-serif; font-weight:800; color:#fff; font-size:1.3rem; margin:0 0 .6rem}
+  footer a{color:#fff}
+  footer .foot-contact{margin:0 0 1rem; line-height:1.7}
+  footer .foot-contact a{font-weight:700}
+  .preview-note{margin:1.4rem 0 0; padding-top:1rem; border-top:1px solid #2b4356; font-size:.92rem; color:#b9cbd8}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="topbar-inner">
+      <img class="logo" src="data:image/png;base64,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" alt="The Drip Doctors logo" width="229" height="144">
+      <p class="topbar-note">Roxburgh Park<br>
+        <a class="topbar-phone" href="tel:+61403769865" aria-label="Call The Drip Doctors on 0403 769 865">0403&nbsp;769&nbsp;865</a>
+      </p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <h1>What&rsquo;s gone wrong?</h1>
+      <p class="lede">Blocked drain, burst pipe, leaking tap, no hot water or a gas problem? Call The Drip Doctors in Roxburgh Park. <strong style="color:#fff">Open 24 hours</strong> for emergency plumbing.</p>
+      <p style="margin:0"><a class="hero-phone" href="tel:+61403769865">0403 769 865</a></p>
+      <a class="call-btn" href="tel:+61403769865">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z" fill="currentColor"/></svg>
+        Call now
+      </a>
+      <p class="hero-note">Urgent problem? Please call rather than send a message. Tell us what&rsquo;s happening and where you are.</p>
+      <p class="hero-services"><span>Blocked drains</span><span class="dot" aria-hidden="true">&middot;</span><span>Burst pipes</span><span class="dot" aria-hidden="true">&middot;</span><span>Gas repairs</span><span class="dot" aria-hidden="true">&middot;</span><span>Hot water</span><span class="dot" aria-hidden="true">&middot;</span><span>Leaking taps</span><span class="dot" aria-hidden="true">&middot;</span><span>Toilet repairs</span></p>
+    </div>
+  </div>
+
+  <section aria-labelledby="router-heading">
+    <div class="wrap">
+      <h2 id="router-heading">What&rsquo;s wrong at your place?</h2>
+      <p class="section-lede">Pick the description that fits. Every button calls the same number. The words help you describe the problem when you call.</p>
+      <div class="router-grid">
+        <article class="symptom">
+          <h3>
+            <svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="2"/></svg>
+            Blocked drain or toilet
+          </h3>
+          <p>Water is backing up, draining slowly, or the toilet won&rsquo;t flush properly. Tell us whether it&rsquo;s a sink, shower, bath or toilet.</p>
+          <a class="call-link" href="tel:+61403769865">Call about a blocked drain</a>
+        </article>
+
+        <article class="symptom">
+          <h3>
+            <svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 3c3.5 4.2 6 7.3 6 10.2A6 6 0 0 1 6 13.2C6 10.3 8.5 7.2 12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Burst pipe or leak
+          </h3>
+          <p>Water is coming out where it shouldn&rsquo;t, under a sink, through a wall or ceiling, or somewhere you can hear dripping. Tell us where the water is coming from.</p>
+          <a class="call-link" href="tel:+61403769865">Call about a burst pipe or leak</a>
+        </article>
+
+        <article class="symptom">
+          <h3>
+            <svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M14 4a2 2 0 1 0-4 0v7.3a4.5 4.5 0 1 0 4 0V4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="17.5" r="2" fill="currentColor"/></svg>
+            No hot water
+          </h3>
+          <p>The shower has gone cold, there&rsquo;s no hot water at the taps, or the hot water system is leaking. Tell us what the system is doing now.</p>
+          <a class="call-link" href="tel:+61403769865">Call about hot water</a>
+        </article>
+
+        <article class="symptom">
+          <h3>
+            <svg class="icon" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M12 3c1 3.2 5 5.4 5 9.3A5 5 0 0 1 7 12.3C7 10 8.2 8.4 9.4 6.8c.3 1.2 1 2.3 2.1 2.9C11.3 7.4 11.5 5 12 3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            Gas problem
+          </h3>
+          <p>You can smell gas, a gas fitting isn&rsquo;t working properly, or you&rsquo;re worried about a gas leak. Call straight away and describe what you can smell or see.</p>
+          <a class="call-link" href="tel:+61403769865">Call about a gas problem</a>
+        </article>
+      </div>
+      <p class="router-note">Not sure which one it is? Call anyway and describe what you can see and hear. We&rsquo;ll talk it through on the phone.</p>
+    </div>
+  </section>
+
+  <section class="services" aria-labelledby="services-heading">
+    <div class="wrap">
+      <h2 id="services-heading">What we do</h2>
+      <p class="section-lede">Plumbing, gas and hot water work. If your job isn&rsquo;t here, call and ask. We&rsquo;ll tell you straight away whether we can help.</p>
+      <ul class="service-list">
+        <li>
+          <span class="name">Blocked drains</span>
+          <span class="note">Sinks, showers, baths and toilets. Tell us where it&rsquo;s blocked.</span>
+        </li>
+        <li>
+          <span class="name">Burst pipes</span>
+          <span class="note">Water coming out under floors, in walls or ceilings.</span>
+        </li>
+        <li>
+          <span class="name">Emergency plumbing</span>
+          <span class="note">Open 24 hours. Call any time, day or night.</span>
+        </li>
+        <li>
+          <span class="name">Gas repairs</span>
+          <span class="note">Describe the fitting and what isn&rsquo;t working properly.</span>
+        </li>
+        <li>
+          <span class="name">Hot water systems</span>
+          <span class="note">Installations, repairs and servicing. LPG system replacements too. Ask when you call.</span>
+        </li>
+        <li>
+          <span class="name">Leaking taps and tap repairs</span>
+          <span class="note">A tap that drips, won&rsquo;t turn off, or needs replacing.</span>
+        </li>
+        <li>
+          <span class="name">Toilet repairs</span>
+          <span class="note">Running, leaking or not flushing properly.</span>
+        </li>
+        <li>
+          <span class="name">Something not listed here?</span>
+          <span class="note">Call <a href="tel:+61403769865">0403 769 865</a> and ask. We&rsquo;ll tell you if we can help.</span>
+        </li>
+      </ul>
+      <p class="services-foot"><strong>Family owned.</strong> Seniors discount available. Mention it when you call.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="areas-heading">
+    <div class="wrap">
+      <h2 id="areas-heading">Around Roxburgh Park</h2>
+      <p class="section-lede">Based in Roxburgh Park (3064), and covering nearby northern suburbs.</p>
+      <ul class="area-chips">
+        <li>Roxburgh Park</li>
+        <li>Craigieburn</li>
+        <li>Greenvale</li>
+        <li>Epping</li>
+        <li>Somerton</li>
+        <li>Campbellfield</li>
+        <li>Meadow Heights</li>
+        <li>Coolaroo</li>
+        <li>Yuroke</li>
+        <li>Donnybrook</li>
+        <li>Mickleham</li>
+      </ul>
+      <p class="areas-note">Not sure about your suburb? Call <a href="tel:+61403769865">0403 769 865</a> and check before you book anything in.</p>
+    </div>
+  </section>
+
+  <section class="tell-us" aria-labelledby="tell-heading">
+    <div class="wrap">
+      <h2 id="tell-heading">When you call, it helps to know</h2>
+      <p class="section-lede">You don&rsquo;t need the technical words. These four things are enough for us to work out the next step.</p>
+      <ul class="tell-list">
+        <li><span class="t">Your suburb and street</span><span class="d">So we know where the job is.</span></li>
+        <li><span class="t">What&rsquo;s happening</span><span class="d">Blocked, leaking, no hot water, or a gas smell, in your own words.</span></li>
+        <li><span class="t">When it started</span><span class="d">Just now, this morning, or over the past few days.</span></li>
+        <li><span class="t">Is water still coming out?</span><span class="d">Yes or no is plenty. If you&rsquo;re not sure, say so.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="enquiry-heading">
+    <div class="wrap">
+      <h2 id="enquiry-heading">Book a job or ask a question</h2>
+      <p class="section-lede">For work that can wait, send an enquiry and we&rsquo;ll get back to you. For anything urgent, please call instead. This form opens your email app, so it isn&rsquo;t the fastest way to reach us.</p>
+      <div class="form-panel">
+        <!-- Preview form: posts via the visitor's email app to the published business email. Replace with the live booking handler at launch. -->
+        <form action="mailto:info@thedripdoctors.com.au" method="post" enctype="text/plain">
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Your name</label>
+              <input id="name" name="Name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input id="phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" required>
+            </div>
+            <div class="field">
+              <label for="suburb">Suburb</label>
+              <input id="suburb" name="Suburb" type="text" autocomplete="address-level2" placeholder="e.g. Roxburgh Park">
+            </div>
+            <div class="field">
+              <label for="job">What&rsquo;s the job?</label>
+              <select id="job" name="Job">
+                <option>Blocked drain or toilet</option>
+                <option>Burst pipe or leak</option>
+                <option>No hot water</option>
+                <option>Gas problem</option>
+                <option>Leaking tap</option>
+                <option>Toilet repair</option>
+                <option>Hot water system (new, repair or service)</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field field-wide">
+              <label for="details">Details <span class="hint">(what&rsquo;s happening, and when it started)</span></label>
+              <textarea id="details" name="Details" rows="4"></textarea>
+            </div>
+            <div class="field field-wide">
+              <button class="submit-btn" type="submit">Send enquiry by email</button>
+              <p class="form-note">Opens your email app with these details filled in, addressed to info@thedripdoctors.com.au.</p>
+            </div>
+          </div>
+        </form>
+        <div class="form-call">
+          <span><strong>Need us sooner?</strong></span>
+          <a class="call-link" style="display:inline-flex; align-items:center; min-height:56px; padding:.7rem 1.3rem; background:var(--call); color:#fff; border-radius:10px; font-family:Archivo, sans-serif; font-weight:700; text-decoration:none" href="tel:+61403769865">Call 0403 769 865</a>
+          <span>or email <a href="mailto:info@thedripdoctors.com.au">info@thedripdoctors.com.au</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="foot-name">The Drip Doctors</p>
+    <p class="foot-contact">
+      Roxburgh Park VIC 3064 &middot; Open 24 hours<br>
+      <a href="tel:+61403769865">0403 769 865</a> &middot;
+      <a href="mailto:info@thedripdoctors.com.au">info@thedripdoctors.com.au</a>
+    </p>
+    <p class="preview-note">Preview website prepared for The Drip Doctors, Roxburgh Park. Details are taken from public listings. Please confirm services, hours and contact details before this goes live.</p>
+  </div>
+</footer>
+</body>
+</html>
