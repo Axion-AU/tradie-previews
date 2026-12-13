@@ -69,6 +69,7 @@ body{
 img{display:block;max-width:100%}
 a{color:var(--wine);text-underline-offset:.18em}
 a:hover{color:var(--green)}
+  footer a:hover{color:var(--cream)}
 :focus-visible{outline:3px solid var(--clay);outline-offset:3px;border-radius:2px}
 .skip{
   position:absolute;left:1rem;top:-4rem;z-index:60;background:var(--green);
@@ -76,6 +77,7 @@ a:hover{color:var(--green)}
   transition:top .2s ease;
 }
 .skip:focus{top:0;color:var(--cream)}
+  .skip:hover{color:var(--cream)}
 .wrap{width:min(1180px,calc(100% - 2.5rem));margin-inline:auto}
 
 /* ---------- header ---------- */
@@ -90,7 +92,7 @@ header.site{
 }
 .wordmark em{color:var(--wine)}
 .wordmark small{
-  display:block;font-family:var(--sans);font-size:.68rem;font-weight:500;
+  display:block;font-family:var(--sans);font-size:.75rem;font-weight:500;
   letter-spacing:.22em;text-transform:uppercase;color:var(--clay-dark);margin-top:.2rem;
 }
 nav.main{display:flex;align-items:center;gap:1.4rem}
@@ -108,12 +110,7 @@ nav.main a.call:hover{background:var(--wine)}
 
 /* ---------- hero ---------- */
 .hero{padding:2.6rem 0 3.4rem;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
-.eyebrow{
-  display:flex;align-items:center;gap:.8rem;color:var(--clay-dark);
-  font-size:.8rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;margin:0 0 1.1rem;
-}
-.eyebrow::before{content:"";width:2.6rem;height:1px;background:var(--clay)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}.eyebrow::before{content:"";width:2.6rem;height:1px;background:var(--clay)}
 h1{
   font-family:var(--serif);font-weight:500;color:var(--green);
   font-size:clamp(2.9rem,6.2vw,5.2rem);line-height:1.02;margin:0 0 1.3rem;
@@ -131,20 +128,16 @@ h1 em{font-style:italic;color:var(--wine)}
 .btn.ghost{background:transparent;color:var(--green);border-color:var(--green)}
 .btn.ghost:hover{background:var(--green);color:var(--cream)}
 .hero-note{
-  border-left:3px solid var(--clay);padding:.25rem 0 .25rem 1rem;
+  padding:.25rem 0;
   max-width:32rem;color:#41534a;font-size:.98rem;margin:0;
 }
 .hero-figure{position:relative;margin:0}
-.hero-figure::before{
-  content:"";position:absolute;inset:1.1rem -1.1rem -1.1rem 1.1rem;
-  border:1.5px solid var(--clay);border-radius:0 9rem 0 0;z-index:0;
-}
 .hero-figure img{
   position:relative;z-index:1;width:100%;height:min(640px,72vh);object-fit:cover;
   border-radius:0 9rem 0 0;box-shadow:0 24px 50px rgba(22,38,29,.25);
 }
 .hero-cap{
-  position:absolute;z-index:2;left:-1.6rem;bottom:2rem;max-width:17.5rem;
+  position:static;margin-top:.9rem;max-width:24rem;
   background:var(--paper);border:1px solid var(--line);border-radius:.4rem;
   padding:.9rem 1.1rem;box-shadow:0 12px 30px rgba(22,38,29,.18);
   font-family:var(--serif);font-style:italic;font-size:1.18rem;line-height:1.35;color:var(--green);
@@ -158,12 +151,7 @@ h1 em{font-style:italic;color:var(--wine)}
 }
 
 /* ---------- shared section type ---------- */
-section{padding:3.6rem 0}
-.kicker{
-  font-size:.8rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
-  color:var(--clay-dark);margin:0 0 .7rem;
-}
-h2{
+section{padding:3.6rem 0}h2{
   font-family:var(--serif);font-weight:500;color:var(--green);
   font-size:clamp(2.1rem,4vw,3.1rem);line-height:1.08;margin:0 0 1rem;
 }
@@ -192,8 +180,7 @@ h2 em{font-style:italic;color:var(--wine)}
 .lookbook{background:var(--green-deep);color:var(--cream);border-radius:0}
 .lookbook h2{color:var(--cream)}
 .lookbook h2 em{color:#e5a58f}
-.lookbook .kicker{color:#d9a284}
-.lookbook .section-intro{color:#cfd8c9}
+.lookbook.lookbook .section-intro{color:#cfd8c9}
 .plates{columns:2;column-gap:1.8rem}
 .plate{margin:0 0 2rem;break-inside:avoid}
 .plate img{width:100%;object-fit:cover;border-radius:.35rem}
@@ -243,12 +230,7 @@ h2 em{font-style:italic;color:var(--wine)}
 /* ---------- seasons ---------- */
 .seasons{background:var(--paper);border-block:1px solid var(--line)}
 .season-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
-.season{
-  border-top:3px solid var(--sage);padding:1.2rem .2rem 0;
-}
-.season:nth-child(2){border-top-color:var(--clay)}
-.season:nth-child(3){border-top-color:var(--wine)}
-.season:nth-child(4){border-top-color:var(--green)}
+.season{padding:1.2rem .2rem 0;}
 .season h3{font-family:var(--serif);font-size:1.6rem;font-weight:600;color:var(--green);margin:0 0 .5rem}
 .season p{margin:0;color:#41534a;font-size:.99rem}
 @media (max-width:900px){.season-grid{grid-template-columns:1fr 1fr}}
@@ -283,8 +265,7 @@ details p{margin:0 0 1rem;color:#41534a;max-width:38rem}
 .enquire{background:var(--green);color:var(--cream)}
 .enquire h2{color:var(--cream)}
 .enquire h2 em{color:#e5a58f}
-.enquire .kicker{color:#d9a284}
-.enquire .section-intro{color:#d6ddcc}
+.enquire.enquire .section-intro{color:#d6ddcc}
 .note{
   background:
     linear-gradient(transparent 0 2.55rem, rgba(168,95,67,.18) 2.55rem 2.62rem);
@@ -339,7 +320,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <header class="site">
   <div class="wrap bar">
     <a class="wordmark" href="#top" aria-label="Lou Lou's Florist, home">Lou <em>Lou&rsquo;s</em> Florist
-      <small>Ballarat East</small></a>
+      </a>
     <nav class="main" aria-label="Main">
       <a href="#weddings">Weddings</a>
       <a href="#lookbook">Lookbook</a>
@@ -356,8 +337,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <div class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Lou Lou&rsquo;s Florist &middot; Ballarat East</p>
-      <h1>Wedding flowers,<br><em>made</em> in<br>Ballarat East.</h1>
+      <h1>Wedding flowers,<br>made in<br>Ballarat East.</h1>
       <p class="lede">I&rsquo;m <strong>Lyrinda Martin</strong>. I work from home on Humffray Street North, making bouquets and arrangements for weddings and other occasions.</p>
       <div class="cta-row">
         <a class="btn" href="#enquire">Enquire about your date</a>
@@ -368,7 +348,7 @@ html.js .reveal.in{opacity:1;transform:none}
     <figure class="hero-figure">
       <img src="assets/fb-06.jpg" width="1080" height="1080"
            alt="A bride in a lace dress holding a bouquet of blush and cream roses with gypsophila and pampas grass, standing by a window">
-      <figcaption class="hero-cap"><span>From the lookbook</span>A bride&rsquo;s bouquet in blush and cream roses, gypsophila and pampas.</figcaption>
+      <figcaption class="hero-cap">A bride&rsquo;s bouquet in blush and cream roses, gypsophila and pampas.</figcaption>
     </figure>
   </div>
 </div>
@@ -376,8 +356,7 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- ================= OCCASIONS ================= -->
 <section aria-labelledby="occasions-h" style="padding-top:1rem">
   <div class="wrap">
-    <p class="kicker">Start here</p>
-    <h2 id="occasions-h">Start with the <em>occasion</em></h2>
+    <h2 id="occasions-h">Start with the occasion</h2>
     <p class="section-intro">Most enquiries start with a date and a colour in mind. Tell me what the flowers are for, and I&rsquo;ll know what details I need from you.</p>
     <div class="paths">
       <a class="path reveal" href="#enquire" data-occasion="Wedding">
@@ -414,39 +393,38 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- ================= LOOKBOOK ================= -->
 <section class="lookbook" id="lookbook" aria-labelledby="lookbook-h">
   <div class="wrap">
-    <p class="kicker">The lookbook</p>
     <h2 id="lookbook-h">Photos of weddings and arrangements</h2>
     <p class="section-intro">Some of my work — outdoor ceremonies, gardens and arrangements around Ballarat.</p>
     <div class="plates">
       <figure class="plate p1 reveal">
         <img src="assets/fb-09.jpg" width="1080" height="1080" loading="lazy"
              alt="Top-down view of a bouquet with deep red roses, large native blooms, eucalyptus leaves and red berries on a gravel background">
-        <figcaption><b>Wedding bouquet</b>Deep red roses with native foliage and berries, tied close together.</figcaption>
+        <figcaption>Deep red roses with native foliage and berries, tied close together.</figcaption>
       </figure>
       <figure class="plate p2 reveal">
         <img src="assets/fb-01.jpg" width="1080" height="1080" loading="lazy"
              alt="Blush and cream rose arrangement on a wine barrel beside a brick ceremony aisle lined with white chairs, with a flower-dressed arbour in the distance">
-        <figcaption><b>Ceremony aisle</b>Blush and cream roses along the ceremony aisle, with the arbour dressed to match behind.</figcaption>
+        <figcaption>Blush and cream roses along the ceremony aisle, with the arbour dressed to match behind.</figcaption>
       </figure>
       <figure class="plate p3 reveal">
         <img src="assets/fb-07.jpg" width="1080" height="1080" loading="lazy"
              alt="A bride between two bridesmaids in dusty pink dresses, each holding a matching bouquet of blush roses and pampas grass">
-        <figcaption><b>Bridesmaids</b>The bridesmaids&rsquo; bouquets picked up the dusty pink of their dresses.</figcaption>
+        <figcaption>The bridesmaids&rsquo; bouquets picked up the dusty pink of their dresses.</figcaption>
       </figure>
       <figure class="plate p4 reveal">
         <img src="assets/fb-04.jpg" width="1080" height="1080" loading="lazy"
              alt="Close view of one corner of a ceremony arbour covered in cream and pink roses, gypsophila, eucalyptus and pampas grass">
-        <figcaption><b>Ceremony arbour</b>One corner of the arbour, close up. Roses and gypsophila with eucalyptus and pampas.</figcaption>
+        <figcaption>One corner of the arbour, close up. Roses and gypsophila with eucalyptus and pampas.</figcaption>
       </figure>
       <figure class="plate p5 reveal">
         <img src="assets/fb-03.jpg" width="1080" height="1080" loading="lazy"
              alt="Close detail of blush and cream roses with gypsophila arranged on a tiered white wedding cake">
-        <figcaption><b>Cake table</b>Fresh flowers for the cake table, in the same blush tones as the bouquets.</figcaption>
+        <figcaption>Fresh flowers for the cake table, in the same blush tones as the bouquets.</figcaption>
       </figure>
       <figure class="plate p6 reveal">
         <img src="assets/fb-08.jpg" width="1080" height="1080" loading="lazy"
              alt="A white garden arbour dressed with deep red and burgundy flowers at the top of gravel steps in a sunny garden">
-        <figcaption><b>Garden ceremony</b>A garden ceremony in full sun. Deep reds against the white arbour and the hedge.</figcaption>
+        <figcaption>A garden ceremony in full sun. Deep reds against the white arbour and the hedge.</figcaption>
       </figure>
     </div>
   </div>
@@ -460,8 +438,7 @@ html.js .reveal.in{opacity:1;transform:none}
       <figcaption>The timber arbour dressed on both posts, with the garden and the hills behind it.</figcaption>
     </figure>
     <div>
-      <p class="kicker">Weddings</p>
-      <h2 id="weddings-h">Flowers are a big part of <em>how the day looks</em></h2>
+      <h2 id="weddings-h">Flowers are a big part of how the day looks</h2>
       <p>Flowers show up in most of your photos, so I start by talking about colours and the feel of the day, not a list of flower names.</p>
       <p><strong style="color:var(--green)">What helps when you enquire:</strong></p>
       <ul class="checklist">
@@ -478,7 +455,6 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- ================= SEASONS ================= -->
 <section class="seasons" id="seasons" aria-labelledby="seasons-h">
   <div class="wrap">
-    <p class="kicker">Season to season</p>
     <h2 id="seasons-h">Flowers by season</h2>
     <p class="section-intro">What&rsquo;s in season depends on the time of year. Here&rsquo;s what to think about for each season.</p>
     <div class="season-grid">
@@ -511,7 +487,6 @@ html.js .reveal.in{opacity:1;transform:none}
       <figcaption>Mauve and blush roses, tied with lace.</figcaption>
     </figure>
     <div>
-      <p class="kicker">About the studio</p>
       <h2 id="about-h">I&rsquo;m Lyrinda</h2>
       <p class="big">I have been a florist in Ballarat for thirty years. Twenty of those years I have worked from home in Ballarat East, around family life, and I still love the job.</p>
       <p>The studio is in my home on Humffray Street North. People find me through the Brown Hill community directory, through my Facebook page, and often because a friend or a venue passed my name on. However you arrived here, you are welcome to write and ask. A date and a rough idea of the look is a fine place to start.</p>
@@ -530,7 +505,6 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- ================= FAQ ================= -->
 <section aria-labelledby="faq-h" style="padding-top:2.2rem">
   <div class="wrap">
-    <p class="kicker">Good questions</p>
     <h2 id="faq-h">Questions I&rsquo;m often asked</h2>
     <div class="faq-list">
       <details>
@@ -556,7 +530,6 @@ html.js .reveal.in{opacity:1;transform:none}
 <!-- ================= ENQUIRE ================= -->
 <section class="enquire" id="enquire" aria-labelledby="enquire-h">
   <div class="wrap">
-    <p class="kicker">Enquire</p>
     <h2 id="enquire-h">Send me a note about your day</h2>
     <p class="section-intro">Put down what you know so far. A date, a suburb and a colour can be plenty to start a conversation. Fill this in and it will open your email app, addressed to me.</p>
 
