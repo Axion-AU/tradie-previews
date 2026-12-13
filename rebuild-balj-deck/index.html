@@ -29,7 +29,7 @@
     "postalCode": "3030",
     "addressCountry": "AU"
   },
-  "areaServed": ["Werribee", "Werribee South", "Wyndham Vale", "Hoppers Crossing", "Manor Lakes", "Point Cook", "Mambourin", "Williams Landing", "Seabrook", "Tarneit", "Cocoroc", "Melbourne"],
+  "areaServed": ["Werribee", "Melbourne"],
   "sameAs": ["https://www.localsearch.com.au/profile/balj-deck-and-rattan-landscaping-werribee/clszg1tkt004x0akz6xl75f2j"],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -95,10 +95,20 @@
   }
   h1{
     font-size:clamp(2.05rem,5.2vw,3.5rem);line-height:1.08;letter-spacing:-.015em;
-    margin:0 0 1rem;max-width:15ch;font-weight:800;
+    margin:0 0 1rem;max-width:24ch;font-weight:800;
   }
   .lede{font-size:1.16rem;color:var(--ink-soft);max-width:62ch;margin:0 0 1.5rem}
   .ctarow{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:2.2rem}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:2rem;align-items:start;margin-bottom:2.2rem}
+  .hero-grid>*{min-width:0}
+  @media (min-width:960px){
+    .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:2.5rem}
+    .hero-grid .lede{max-width:48ch}
+  }
+  .draw-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  @media (max-width:760px){
+    .sectdraw .draw-scroll svg{min-width:560px}
+  }
   .btn{
     display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;
     padding:.8rem 1.35rem;border-radius:999px;font-size:1rem;border:2px solid var(--green);
@@ -225,7 +235,8 @@
 
 <main id="top">
   <section class="hero">
-    <div class="wrap">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
       <p class="eyebrow">Landscaping in Werribee</p>
       <h1>Backyard decks, pergolas and concrete around Werribee.</h1>
       <p class="lede">Balj Rattan Landscaping builds the outdoor parts of the yard: a deck off the house, a pergola for shade, retaining walls on sloping blocks, concrete slabs and paths, and garden beds to finish it out. Ring for a free quote, or send a photo of your yard to start.</p>
@@ -233,15 +244,9 @@
         <a class="btn btn-call" href="tel:+61434081415">Call 0434 081 415</a>
         <a class="btn btn-plan" href="#plan">Plan your yard below</a>
       </div>
-    </div>
-  </section>
-
-  <section class="planner" id="plan">
-    <div class="wrap">
-      <h2>Put your yard together</h2>
-      <p class="intro">This drawing shows how the parts sit together in a side view of a yard: the house on the left, the ground falling away to the right. Tap each part to add it to the drawing or take it off, then send Balj a photo of your real yard to price it.</p>
-
+      </div>
       <figure class="sectdraw">
+        <div class="draw-scroll">
         <svg viewBox="0 0 960 440" role="img" aria-label="Side-view drawing of a backyard: house wall and door on the left, a deck and pergola in the middle, concrete slab, stepped retaining walls and garden beds toward the fence on the right.">
           <!-- soil and ground -->
           <path d="M0,322 L960,372 L960,440 L0,440 Z" fill="#dcc79e"/>
@@ -347,8 +352,18 @@
           <circle cx="880" cy="72" r="24" fill="#e8c99a"/>
           <circle cx="880" cy="72" r="34" fill="none" stroke="#e8c99a" stroke-width="2" stroke-dasharray="4 7"/>
         </svg>
+        </div>
         <figcaption>A drawing of how the parts fit together, not a photo of a finished yard. Your block will be different. Send Balj a photo of it and he will work out what fits.</figcaption>
       </figure>
+    </div>
+  </section>
+
+  <section class="planner" id="plan">
+    <div class="wrap">
+      <h2>Put your yard together</h2>
+      <p class="intro">This drawing shows how the parts sit together in a side view of a yard: the house on the left, the ground falling away to the right. Tap each part to add it to the drawing or take it off, then send Balj a photo of your real yard to price it.</p>
+
+      
 
       <div class="chips" role="group" aria-label="Yard parts">
         <button type="button" class="chip" data-zone="z-deck" data-label="a deck" aria-pressed="true">1 · Deck</button>
@@ -394,7 +409,7 @@
         <li>
           <span class="num">5</span>
           <h3>Landscaping and garden beds</h3>
-          <p>Garden beds, planting and turf areas that finish the edges once the deck, walls and concrete are in. Landscaping is what makes the hard work look settled.</p>
+          <p>Garden beds, planting and turf areas that finish the edges once the deck, walls and concrete are in. Garden beds and planting finish the edges around the deck, walls and concrete.</p>
         </li>
       </ol>
     </div>
@@ -426,7 +441,7 @@
   <section class="area" id="area">
     <div class="wrap">
       <h2>Based in Werribee</h2>
-      <p>Balj is based on High St in Werribee and books work across Melbourne. Yards like these turn up in the newer estates and the older streets alike. If your suburb is not listed, ask when you ring.</p>
+      <p>Balj is based on High St in Werribee and books work across Melbourne. The suburbs below are nearby suburbs named on his listing. If your suburb is not listed, ask when you ring.</p>
       <ul class="suburbs">
         <li class="base">Werribee</li>
         <li>Werribee South</li>
