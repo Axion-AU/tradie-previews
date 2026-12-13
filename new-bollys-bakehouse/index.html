@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolly's Bakehouse | Bakery in Horsham Plaza, Horsham VIC</title>
+<meta name="description" content="Bolly's Bakehouse is a family owned bakery in Horsham Plaza, Horsham. Bread and sweets baked fresh daily, hot pastries, mini pizzas and sweet scrolls. Call (03) 5382 6124.">
+<meta name="theme-color" content="#191a17">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bolly's Bakehouse, Horsham">
+<meta property="og:description" content="Family owned bakehouse in Horsham Plaza. Bread and sweets baked fresh daily, and hot pastries from the oven.">
+<meta property="og:locale" content="en_AU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Bolly's Bakehouse",
+  "description": "Family owned bakehouse in Horsham Plaza baking bread and sweets fresh daily, with hot pastries.",
+  "telephone": "+61 3 5382 6124",
+  "email": "bollysbakehouse@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Horsham Plaza, 36 Darlot Street",
+    "addressLocality": "Horsham",
+    "addressRegion": "VIC",
+    "postalCode": "3400",
+    "addressCountry": "AU"
+  },
+  "foundingDate": "2025",
+  "sameAs": ["https://www.facebook.com/p/Bollys-Bakehouse-61583543247237/"]
+}
+</script>
+<style>
+  :root{
+    --canopy:#191a17;
+    --ink:#25271f;
+    --ink-soft:#4c5044;
+    --sage-deep:#46543d;
+    --sage:#7e9a83;
+    --sage-light:#a9c2ae;
+    --sage-pale:#e1e8d9;
+    --paper:#ffffff;
+    --line:#c9d2bf;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:1.125rem;
+    line-height:1.65;
+  }
+  ::selection{background:var(--sage-pale);color:var(--ink)}
+  a{color:var(--sage-deep);text-underline-offset:3px}
+  a:hover{color:var(--ink)}
+  :focus-visible{outline:3px solid var(--sage-deep);outline-offset:3px}
+  .dark-section :focus-visible{outline-color:var(--sage-light)}
+  img{max-width:100%;height:auto;display:block}
+  .skip{
+    position:absolute;left:-9999px;top:0;background-color:#a9c2ae;color:#191a17;
+    padding:.7rem 1.1rem;z-index:60;font-weight:600;text-decoration:none;
+  }
+  .sr-only{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+    overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+  }
+  .skip:focus{left:.75rem;top:.75rem}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 clamp(1rem,4vw,2.5rem)}
+  h2{
+    font-family:"Oswald",system-ui,sans-serif;
+    font-weight:600;
+    font-size:clamp(1.7rem,4.5vw,2.4rem);
+    line-height:1.15;
+    letter-spacing:.01em;
+    margin:0 0 1rem;
+  }
+  p{margin:0 0 1.1rem;max-width:62ch}
+  .call-button{
+    display:inline-block;
+    background:var(--sage-light);
+    color:var(--canopy);
+    font-weight:700;
+    font-size:1.125rem;
+    text-decoration:none;
+    padding:.85rem 1.6rem;
+    border:2px solid var(--sage-light);
+  }
+  .call-button:hover{background:var(--sage-pale);border-color:var(--sage-pale);color:var(--canopy)}
+
+  /* ---------- canopy hero: the black hood sign inside the shop ---------- */
+  .hero{
+    background:var(--canopy);
+    color:#fff;
+    padding:clamp(3rem,9vw,6rem) 0 clamp(2.5rem,7vw,4.5rem);
+  }
+  .hero .sign{text-align:left;max-width:760px}
+  .hero h1{
+    margin:0;
+    font-weight:400;
+    line-height:1;
+  }
+  .hero .sign-crop{width:min(620px,100%);height:auto;display:block;border-radius:4px}
+  .hero .lede{
+    font-size:clamp(1.15rem,3vw,1.35rem);
+    line-height:1.55;
+    color:#eceee6;
+    max-width:54ch;
+    margin:2rem 0 1.6rem;
+  }
+  .hero .hero-note{margin:1rem 0 0;font-size:1rem;color:var(--sage-light)}
+
+  /* ---------- photo plates ---------- */
+  figure{margin:0}
+  figure img{border:2px solid var(--canopy)}
+  figcaption{
+    font-size:.98rem;
+    color:var(--ink-soft);
+    margin-top:.7rem;
+    max-width:62ch;
+  }
+  .plate-section{padding:clamp(2.5rem,7vw,4.5rem) 0}
+
+  /* ---------- fresh daily ---------- */
+  .fresh{background:var(--sage-pale);padding:clamp(2.5rem,7vw,4.5rem) 0}
+  .fresh-grid{display:grid;gap:2rem;align-items:start}
+  @media (min-width:820px){
+    .fresh-grid{grid-template-columns:5fr 6fr;gap:3rem}
+    .racks-grid{grid-template-columns:5fr 7fr;gap:3rem}
+  }
+  .fresh .portrait{max-width:440px}
+  @media (min-width:820px){ .fresh .portrait{max-width:none} }
+
+  /* ---------- racks ---------- */
+  .racks-grid{display:grid;gap:2rem;align-items:start}
+  .racks ul{
+    margin:0 0 1.1rem;
+    padding-left:1.25rem;
+    max-width:52ch;
+  }
+  .racks li{margin-bottom:.45rem}
+
+  /* ---------- closing contact band ---------- */
+  .contact{
+    background:var(--canopy);
+    color:#fff;
+    padding:clamp(2.5rem,7vw,4.5rem) 0;
+  }
+  .contact h2{color:#fff}
+  .contact p{color:#eceee6}
+  .contact a{color:var(--sage-light)}
+  .contact a:hover{color:#fff}
+  .contact .call-button{color:var(--canopy);margin:1.2rem 0 1.8rem}
+  .contact .call-button:hover{color:var(--canopy)}
+  .contact address{font-style:normal;line-height:1.7}
+  .contact .detail-links{margin-top:1.2rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem}
+
+  footer{
+    background:var(--canopy);
+    color:#c6cbbd;
+    border-top:1px solid #34362e;
+    padding:1.4rem 0 2rem;
+    font-size:.95rem;
+  }
+  footer p{margin:0 0 .4rem;max-width:none}
+  footer a{color:var(--sage-light)}
+  footer a:hover{color:#ffffff}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero dark-section">
+  <div class="wrap">
+    <div class="sign">
+      <h1 class="sr-only">Bolly&rsquo;s Bakehouse</h1>
+      <img class="sign-crop" src="assets/sign-crop.jpg" width="720" height="292" alt="The Bolly's Bakehouse painted sign: green script Bolly's over tall BAKEHOUSE lettering with a wheat sprig and Est. 2025">
+      <p class="lede">A family owned bakehouse in Horsham Plaza. We bake a variety of bread and sweets fresh daily, and we sell hot pastries too.</p>
+      <p><a class="call-button" href="tel:+61353826124">Call (03) 5382 6124</a></p>
+      <p class="hero-note">Takeaway available.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="plate-section" aria-label="The shopfront">
+    <div class="wrap">
+      <figure>
+        <img src="assets/shopfront.jpg" width="1600" height="1200" alt="The Bolly's Bakehouse shopfront in Horsham Plaza, with the signed counter and shelves of baked goods inside and a table of bread out front">
+        <figcaption>Bolly&rsquo;s Bakehouse at Horsham Plaza, 36 Darlot Street, Horsham. Photo: Bolly&rsquo;s Bakehouse.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="fresh" aria-labelledby="fresh-heading">
+    <div class="wrap">
+      <div class="fresh-grid">
+        <figure class="portrait">
+          <img src="assets/doughnuts.jpg" width="1200" height="1600" alt="Four doughnuts on a board, two with pink icing and two dusted with powdered sugar, with shelves of rolls and loaves behind them">
+          <figcaption>On the board: doughnuts with pink icing and powdered sugar, with the bread shelves behind them. Photo: Bolly&rsquo;s Bakehouse.</figcaption>
+        </figure>
+        <div>
+          <h2 id="fresh-heading">Baked fresh daily</h2>
+          <p>We are a locally owned bakehouse, and everything starts with the daily bake. Bread and sweets come out of the oven fresh each day, and the hot pastries go straight onto the counter.</p>
+          <p>If you are passing through the Plaza, call in and see what is on the shelves. Takeaway is available.</p>
+          <p><a href="tel:+61353826124">Call (03) 5382 6124</a> if you would like to check what is in before you come down.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="racks plate-section" aria-labelledby="racks-heading">
+    <div class="wrap">
+      <div class="racks-grid">
+        <div>
+          <h2 id="racks-heading">On the racks</h2>
+          <ul>
+            <li>Loaves and rolls</li>
+            <li>Hot pastries</li>
+            <li>Mini pizzas</li>
+            <li>Sweet scrolls</li>
+            <li>Doughnuts and sweets</li>
+          </ul>
+          <p>The shelves change with the bake, so the surest way to know what is in today is to ring us or call in.</p>
+        </div>
+        <figure>
+          <img src="assets/racks.jpg" width="1600" height="1200" alt="Cooling racks filled with loaves, rolls and savoury topped items inside the bakehouse, under a black canopy signed Bolly's in white script">
+          <figcaption>Loaves, rolls and savoury items on the racks inside the shop. Photo: Bolly&rsquo;s Bakehouse.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact dark-section" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <h2 id="contact-heading">Call the bakehouse</h2>
+      <p>We are in Horsham Plaza on Darlot Street. Ring us on the number below, send an email, or find us on Facebook.</p>
+      <p><a class="call-button" href="tel:+61353826124">Call (03) 5382 6124</a></p>
+      <address>
+        Bolly&rsquo;s Bakehouse<br>
+        Horsham Plaza, 36 Darlot Street<br>
+        Horsham VIC 3400
+      </address>
+      <p class="detail-links">
+        <a href="mailto:bollysbakehouse@hotmail.com">bollysbakehouse@hotmail.com</a>
+        <a href="https://www.facebook.com/p/Bollys-Bakehouse-61583543247237/">Bolly&rsquo;s Bakehouse on Facebook</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Bolly&rsquo;s Bakehouse &middot; Horsham Plaza, 36 Darlot Street, Horsham VIC 3400 &middot; <a href="tel:+61353826124">(03) 5382 6124</a></p>
+    <p>Photographs: Bolly&rsquo;s Bakehouse, supplied to Visit Horsham.</p>
+  </div>
+</footer>
+
+</body>
+</html>
