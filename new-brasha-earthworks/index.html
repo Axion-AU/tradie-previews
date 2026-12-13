@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brasha Earthworks | Earthworks and excavation around Toowoomba</title>
+<meta name="description" content="Brasha Earthworks does site cuts, pads, trenching, gravel driveways, retaining walls and wet hire for domestic, commercial and civil jobs around Toowoomba, Highfields and the Lockyer Valley. Call 0429 867 881.">
+<style>
+  :root{
+    --navy:#0b2b4b;
+    --navy-2:#123a63;
+    --royal:#1b4f9c;
+    --sun:#ffc61a;
+    --amber:#f59e0b;
+    --paper:#f6f7f5;
+    --paper-2:#e9eef0;
+    --ink:#16283a;
+    --muted:#43566a;
+    --line:#c9d4da;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Archivo","Helvetica Neue",Arial,system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.55;
+    font-size:17px;
+  }
+  img{max-width:100%;display:block}
+  a{color:var(--royal)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header{background:var(--paper)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .bar .logo{height:72px;width:auto;background:#fff;border-radius:8px;padding:5px}
+  .bar nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+  .bar nav a{
+    font-weight:700;font-size:15px;text-decoration:none;color:var(--navy);
+    padding:12px 16px;border-radius:8px;min-height:48px;display:inline-flex;align-items:center;
+  }
+  .bar nav a.call{background:var(--navy);color:#fff}
+  .bar nav a.call:hover{background:var(--navy-2)}
+  .bar nav a.mail{border:2px solid var(--navy)}
+  .bar nav a.mail:hover{background:var(--paper-2)}
+
+  /* hero */
+  .hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+  .contours{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .hero-in{position:relative;padding:64px 20px 72px;max-width:860px}
+  .sheet-label{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;font-weight:500;
+    display:inline-block;background:var(--sun);color:var(--navy);
+    padding:10px 14px;border-radius:6px;margin:0 0 22px;
+  }
+  h1{
+    font-size:clamp(38px,7.2vw,72px);line-height:1.03;font-weight:900;letter-spacing:-0.02em;
+    margin:0 0 22px;max-width:13em;
+  }
+  .hero p.lede{font-size:clamp(18px,2.4vw,22px);line-height:1.5;color:#e8eef5;margin:0 0 34px;max-width:36em}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:56px;padding:16px 26px;border-radius:10px;font-weight:800;font-size:17px;
+    text-decoration:none;
+  }
+  .btn-sun{background:var(--sun);color:var(--navy)}
+  .btn-sun:hover{background:#ffd34d}
+  .btn-ghost{border:2px solid #fff;color:#fff;background:transparent}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-navy:hover{background:var(--navy-2)}
+  .hero-note{margin:22px 0 0;font-size:15px;color:#c4d3e2}
+  .hero-note strong{color:#fff}
+
+  .teeth{display:block;width:100%;height:20px;background:var(--paper)}
+  .teeth svg{display:block;width:100%;height:20px}
+
+  /* sections */
+  section{padding:64px 0}
+  h2{font-size:clamp(28px,4.4vw,42px);line-height:1.12;font-weight:900;letter-spacing:-0.015em;color:var(--navy);margin:0 0 14px}
+  .section-lede{font-size:19px;color:var(--muted);max-width:42em;margin:0 0 40px}
+
+  .job{
+    display:grid;grid-template-columns:1fr;gap:26px;align-items:center;
+    padding:34px 0;
+  }
+  .job:first-of-type{padding-top:8px}
+  .plan{
+    background:#fff;border:2px solid var(--navy);border-radius:14px;padding:20px 20px 14px;
+  }
+  .plan figcaption{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;color:var(--muted);
+    padding:14px 4px 12px;margin:0;
+  }
+  .job h3{font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--navy);margin:0 0 10px;line-height:1.2}
+  .job p{margin:0 0 14px;color:var(--ink);max-width:34em}
+  .job ul{margin:0;padding-left:20px;color:var(--muted)}
+  .job ul li{margin:4px 0}
+  @media (min-width:860px){
+    .job{grid-template-columns:1.05fr .95fr;gap:48px}
+    .job.flip .plan{order:2}
+    .job.flip .job-copy{order:1}
+  }
+
+  .other{background:var(--paper-2);border-radius:16px;padding:30px 28px;margin-top:44px}
+  .other h3{font-size:22px;color:var(--navy);margin:0 0 14px;font-weight:800}
+  .other ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+  .other li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;font-weight:600;color:var(--ink)}
+  @media (min-width:720px){.other ul{grid-template-columns:1fr 1fr}}
+
+  /* hire band */
+  .hire{background:var(--sun);color:var(--navy)}
+  .hire h2{color:var(--navy)}
+  .hire .section-lede{color:#3d2e00}
+  .hire-grid{display:grid;gap:28px}
+  @media (min-width:860px){.hire-grid{grid-template-columns:1.2fr .8fr;align-items:center}}
+  .hire p{font-size:19px;margin:0 0 16px;max-width:34em}
+  .hire p:last-of-type{margin-bottom:0}
+  .hire-card{background:var(--navy);color:#fff;border-radius:16px;padding:28px}
+  .hire-card h3{margin:0 0 12px;font-size:21px;color:var(--sun)}
+  .hire-card ul{margin:0;padding-left:20px}
+  .hire-card li{margin:7px 0}
+  .hire .cta-row{margin-top:26px}
+
+  /* steps */
+  .steps{display:grid;gap:20px;counter-reset:step}
+  @media (min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:#fff;border:2px solid var(--navy);border-radius:14px;padding:24px}
+  .step .num{
+    font-family:"IBM Plex Mono",ui-monospace,monospace;font-weight:500;font-size:14px;
+    display:inline-block;background:var(--paper-2);border:1px solid var(--line);color:var(--navy);
+    border-radius:8px;padding:9px 12px;margin-bottom:14px;
+  }
+  .step h3{margin:0 0 8px;font-size:20px;color:var(--navy)}
+  .step p{margin:0;color:var(--muted)}
+
+  /* details */
+  .details{background:#fff;border:2px solid var(--navy);border-radius:16px;padding:16px 28px}
+  .details dl{display:grid;gap:0;margin:0}
+  @media (min-width:720px){.details dl{grid-template-columns:repeat(3,1fr)}}
+  .details .row{padding:24px 0}
+  @media (min-width:720px){.details .row{padding:24px 22px 24px 0}.details .row + .row{border-left:1px solid var(--line);padding-left:22px}}
+  .details dt{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13px;color:var(--muted);margin-bottom:6px}
+  .details dd{margin:0;font-weight:700;color:var(--navy);font-size:18px;line-height:1.4}
+  .details dd span{display:block;font-weight:500;font-size:15px;color:var(--muted);margin-top:4px}
+
+  /* footer */
+  footer{background:var(--navy);color:#fff}
+  .foot-teeth{background:var(--paper)}
+  .foot-in{padding:64px 0 30px}
+  footer h2{color:#fff;max-width:12em}
+  footer .section-lede{color:#c4d3e2}
+  .foot-logo{background:#fff;border-radius:12px;padding:14px 18px;display:inline-block;margin-bottom:28px}
+  .foot-logo img{height:64px;width:auto}
+  .foot-meta{
+    border-top:1px solid rgba(255,255,255,.25);margin-top:44px;padding-top:20px;
+    display:flex;gap:12px 32px;flex-wrap:wrap;font-size:15px;color:#c4d3e2;
+  }
+  .foot-meta a{color:#fff;font-weight:700}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a href="#top" aria-label="Brasha Earthworks, back to top">
+      <img class="logo" src="assets/brasha-logo.png" alt="Brasha Earthworks logo" width="750" height="588">
+    </a>
+    <nav aria-label="Contact">
+      <a class="mail" href="mailto:david@brasha.com.au">david@brasha.com.au</a>
+      <a class="call" href="tel:+61429867881">Call 0429 867 881</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- hero -->
+  <div class="hero">
+    <svg class="contours" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+      <g fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2">
+        <path d="M-40 470 C 220 410, 420 520, 700 460 S 1080 380, 1260 440"/>
+        <path d="M-40 510 C 240 450, 460 560, 740 500 S 1100 420, 1260 480"/>
+        <path d="M-40 430 C 200 370, 400 480, 680 420 S 1060 340, 1260 400"/>
+        <path d="M-40 390 C 180 330, 380 440, 660 380 S 1040 300, 1260 360"/>
+        <path d="M700 -30 C 760 120, 900 160, 980 300 S 1080 480, 1120 590"/>
+        <path d="M790 -30 C 850 120, 980 170, 1050 310 S 1140 480, 1180 590"/>
+        <path d="M610 -30 C 670 120, 810 150, 900 290 S 1000 470, 1040 590"/>
+      </g>
+    </svg>
+    <div class="wrap hero-in">
+      <p class="sheet-label">Site cuts, pads, trenching and driveways</p>
+      <h1>We dig, level and prep sites around Toowoomba.</h1>
+      <p class="lede">Brasha Earthworks does site cuts, pads, trenching, gravel driveways and retaining walls. We work on domestic, commercial and civil sites through Highfields and the Lockyer Valley, and we offer wet hire and combo hire when you need a machine with an operator.</p>
+      <div class="cta-row">
+        <a class="btn btn-sun" href="tel:+61429867881">Call 0429 867 881</a>
+        <a class="btn btn-ghost" href="mailto:david@brasha.com.au?subject=Earthworks%20job%20enquiry">Email David</a>
+      </div>
+      <p class="hero-note">Tell us where the job is and what needs doing. <strong>Ring or email to talk through the job.</strong></p>
+    </div>
+  </div>
+  <div class="teeth" aria-hidden="true">
+    <svg viewBox="0 0 1200 20" preserveAspectRatio="none" focusable="false">
+      <defs>
+        <pattern id="bucketTeeth" width="36" height="20" patternUnits="userSpaceOnUse">
+          <path d="M5 0h24l-6 20H11z" fill="#0b2b4b"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="20" fill="url(#bucketTeeth)"/>
+    </svg>
+  </div>
+
+  <!-- services -->
+  <section aria-labelledby="work-heading">
+    <div class="wrap">
+      <h2 id="work-heading">What we do on site</h2>
+      <p class="section-lede">Most jobs start the same way. A block needs cutting flat, a trench needs digging straight, or a driveway needs grading so water goes where it should. These are the jobs we take on.</p>
+
+      <article class="job">
+        <figure class="plan" style="margin:0">
+          <svg viewBox="0 0 460 240" role="img" aria-label="Diagram of a site cut and fill cross section. High ground on the left is cut down, low ground on the right is filled, to one finished level." style="width:100%;height:auto;display:block">
+            <defs>
+              <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <rect width="9" height="9" fill="#e9eef0"/>
+                <line x1="0" y1="0" x2="0" y2="9" stroke="#123a63" stroke-width="2"/>
+              </pattern>
+              <pattern id="fillDots" width="14" height="14" patternUnits="userSpaceOnUse">
+                <rect width="14" height="14" fill="#ffe9a8"/>
+                <circle cx="4" cy="5" r="1.8" fill="#b97a06"/>
+                <circle cx="10" cy="11" r="1.8" fill="#b97a06"/>
+              </pattern>
+            </defs>
+            <line x1="30" y1="150" x2="430" y2="150" stroke="#0b2b4b" stroke-width="2" stroke-dasharray="8 6"/>
+            <path d="M30 78 L180 78 L230 150 L30 150 Z" fill="url(#hatch)" stroke="#0b2b4b" stroke-width="2"/>
+            <path d="M230 150 L300 150 L430 118 L430 150 Z" fill="url(#fillDots)" stroke="#0b2b4b" stroke-width="2"/>
+            <path d="M30 78 L180 78 L230 150" fill="none" stroke="#0b2b4b" stroke-width="3"/>
+            <path d="M300 150 L430 118" fill="none" stroke="#b97a06" stroke-width="3"/>
+            <line x1="30" y1="150" x2="430" y2="150" stroke="#0b2b4b" stroke-width="2"/>
+            <g font-family="'IBM Plex Mono',monospace" font-size="13" fill="#0b2b4b">
+              <text x="34" y="66">existing ground</text>
+              <text x="70" y="128">cut</text>
+              <text x="330" y="140">fill</text>
+              <text x="300" y="24" fill="#123a63">finished level</text>
+            </g>
+            <line x1="300" y1="30" x2="300" y2="142" stroke="#123a63" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <g font-family="'IBM Plex Mono',monospace" font-size="16" fill="#0b2b4b">
+              <text x="408" y="172">A</text><text x="408" y="196">A′</text>
+            </g>
+          </svg>
+          <figcaption>Section A to A′: cut the high side, fill the low side, finish on level.</figcaption>
+        </figure>
+        <div class="job-copy">
+          <h3>Site cuts, pads and levelling</h3>
+          <p>A house pad, a shed slab area or a work area that slopes the wrong way costs time later. We cut the high spots, fill the low spots and get the area level for the next stage.</p>
+          <ul>
+            <li>Site cuts and pad preparations</li>
+            <li>Levelling and grading</li>
+            <li>General site preparations</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job flip">
+        <figure class="plan" style="margin:0">
+          <svg viewBox="0 0 460 240" role="img" aria-label="Plan view diagram showing a rectangular pad with a trench running along it and a drainage line branching off." style="width:100%;height:auto;display:block">
+            <rect x="60" y="42" width="300" height="150" fill="none" stroke="#0b2b4b" stroke-width="2" stroke-dasharray="9 7"/>
+            <path d="M92 66 L368 66 L368 168 L92 168 Z" fill="none" stroke="#0b2b4b" stroke-width="3"/>
+            <path d="M92 132 L300 132" stroke="#123a63" stroke-width="3"/>
+            <path d="M300 132 L336 96" stroke="#123a63" stroke-width="3"/>
+            <g stroke="#123a63" stroke-width="2">
+              <line x1="120" y1="74" x2="120" y2="58"/><line x1="170" y1="74" x2="170" y2="58"/>
+              <line x1="220" y1="74" x2="220" y2="58"/><line x1="270" y1="74" x2="270" y2="58"/>
+              <line x1="320" y1="74" x2="320" y2="58"/>
+            </g>
+            <circle cx="92" cy="66" r="5" fill="#ffc61a" stroke="#0b2b4b" stroke-width="2"/>
+            <circle cx="368" cy="168" r="5" fill="#ffc61a" stroke="#0b2b4b" stroke-width="2"/>
+            <g font-family="'IBM Plex Mono',monospace" font-size="13" fill="#0b2b4b">
+              <text x="60" y="28">pad outline</text>
+              <text x="150" y="122">trench</text>
+              <text x="318" y="88">drainage</text>
+              <text x="252" y="212">start and finish points</text>
+            </g>
+          </svg>
+          <figcaption>Plan view: trenches dug where the job needs them, from plumbing runs to drainage.</figcaption>
+        </figure>
+        <div class="job-copy">
+          <h3>Trenching, drainage and service digs</h3>
+          <p>Trenches for plumbing and electrical work, drainage lines, and daylighting where services need exposing. Straight runs, sensible depths, and the site left tidy enough for the next trade.</p>
+          <ul>
+            <li>Plumbing and electrical excavation</li>
+            <li>Trenching and drainage</li>
+            <li>Plumbing site preparations</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <figure class="plan" style="margin:0">
+          <svg viewBox="0 0 460 240" role="img" aria-label="Cross section diagram of a gravel driveway graded to fall away from a building pad." style="width:100%;height:auto;display:block">
+            <path d="M30 178 L130 150 L340 150 L430 196 L430 210 L30 210 Z" fill="#e9eef0" stroke="#0b2b4b" stroke-width="2"/>
+            <path d="M130 150 L340 150 L368 178 L104 178 Z" fill="#ffe9a8" stroke="#b97a06" stroke-width="2"/>
+            <rect x="44" y="86" width="10" height="64" fill="#0b2b4b"/>
+            <rect x="60" y="104" width="10" height="46" fill="#0b2b4b"/>
+            <path d="M54 86 L150 118" stroke="#123a63" stroke-width="1.5" stroke-dasharray="5 5"/>
+            <g font-family="'IBM Plex Mono',monospace" font-size="13" fill="#0b2b4b">
+              <text x="140" y="138">gravel driveway</text>
+              <text x="150" y="104" fill="#123a63">fall away from the pad</text>
+              <text x="30" y="232">levelled and graded base</text>
+            </g>
+            <path d="M330 96 A26 26 0 0 1 356 122" fill="none" stroke="#0b2b4b" stroke-width="2"/>
+            <path d="M356 108 L357 124 L341 120" fill="none" stroke="#0b2b4b" stroke-width="2"/>
+          </svg>
+          <figcaption>Driveway section: gravel spread over a graded base, falling away from the pad.</figcaption>
+        </figure>
+        <div class="job-copy">
+          <h3>Gravel driveways and pads</h3>
+          <p>Access drives and pads built up in gravel, graded so vehicles can get in and water runs off instead of pooling. We also deliver the gravel, fill, topsoil and mulch for the job.</p>
+          <ul>
+            <li>Gravel driveway construction</li>
+            <li>Pad preparations</li>
+            <li>Soil and gravel delivery</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job flip">
+        <figure class="plan" style="margin:0">
+          <svg viewBox="0 0 460 240" role="img" aria-label="Cross section diagram of a sandstone or concrete block retaining wall holding back higher soil." style="width:100%;height:auto;display:block">
+            <defs>
+              <pattern id="soilDots" width="14" height="14" patternUnits="userSpaceOnUse">
+                <rect width="14" height="14" fill="#e9eef0"/>
+                <circle cx="4" cy="5" r="1.8" fill="#8a6d2f"/>
+                <circle cx="10" cy="11" r="1.8" fill="#8a6d2f"/>
+              </pattern>
+            </defs>
+            <path d="M30 92 L268 92 L268 210 L30 210 Z" fill="url(#soilDots)" stroke="#0b2b4b" stroke-width="2"/>
+            <path d="M268 210 L430 210 L430 186 L268 186 Z" fill="#e9eef0" stroke="#0b2b4b" stroke-width="2"/>
+            <g stroke="#0b2b4b" stroke-width="2" fill="#123a63">
+              <rect x="268" y="92" width="52" height="24"/>
+              <rect x="268" y="116" width="52" height="24"/>
+              <rect x="268" y="140" width="52" height="24"/>
+              <rect x="268" y="164" width="52" height="22"/>
+            </g>
+            <g font-family="'IBM Plex Mono',monospace" font-size="13" fill="#0b2b4b">
+              <text x="120" y="82">soil held back</text>
+              <text x="330" y="150">wall</text>
+              <text x="330" y="232">finished ground</text>
+            </g>
+          </svg>
+          <figcaption>Wall section: sandstone or concrete block holding soil at two levels.</figcaption>
+        </figure>
+        <div class="job-copy">
+          <h3>Retaining walls, clearing and clean-ups</h3>
+          <p>Sandstone and concrete block retaining walls for sloping blocks, plus clearing, grubbing and site clean-ups when a place needs opening up or handed back tidy.</p>
+          <ul>
+            <li>Sandstone and concrete block retaining walls</li>
+            <li>Land clearing and grubbing</li>
+            <li>Site clean-ups</li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="other">
+        <h3>Also on the list</h3>
+        <ul>
+          <li>Pier holes from 100mm to 450mm round, up to 2.5m deep</li>
+          <li>Concrete and footing excavation</li>
+          <li>Swimming pool hole digging</li>
+          <li>Landscaping works and preps</li>
+          <li>Civil, commercial and residential sites</li>
+          <li>Gravel, fill, topsoil and mulch supplies</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- hire -->
+  <section class="hire" aria-labelledby="hire-heading">
+    <div class="wrap hire-grid">
+      <div>
+        <h2 id="hire-heading">Need a machine with an operator?</h2>
+        <p>Wet hire and combo hire cover the machines and the person to run them. Tell us the job and the access, and we will bring the right combination.</p>
+        <p>Not sure which machine the job needs? Ring us and we will talk through the gear for it.</p>
+        <div class="cta-row">
+          <a class="btn btn-navy" href="tel:+61429867881">Call 0429 867 881</a>
+          <a class="btn" href="mailto:david@brasha.com.au?subject=Wet%20hire%20and%20combo%20hire%20enquiry" style="border:2px solid #0b2b4b;color:#0b2b4b">Email about hire</a>
+        </div>
+      </div>
+      <div class="hire-card">
+        <h3>Wet and combo hire</h3>
+        <ul>
+          <li>Excavator hire with operator</li>
+          <li>Posi Track hire with operator</li>
+          <li>Tipper hire to move material on and off site</li>
+          <li>Attachments for the job at hand</li>
+          <li>Laser levels for accurate work</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- steps -->
+  <section aria-labelledby="steps-heading">
+    <div class="wrap">
+      <h2 id="steps-heading">How a job runs</h2>
+      <p class="section-lede">Three steps, in plain order.</p>
+      <div class="steps">
+        <div class="step">
+          <span class="num">Step 1</span>
+          <h3>Tell us about the job</h3>
+          <p>Ring or email with where the job is and what needs digging, cutting, levelling or clearing. Photos help if you have them.</p>
+        </div>
+        <div class="step">
+          <span class="num">Step 2</span>
+          <h3>We talk through the details</h3>
+          <p>Access, levels, materials and timing get sorted out with you before work starts, so there are no surprises on the day.</p>
+        </div>
+        <div class="step">
+          <span class="num">Step 3</span>
+          <h3>The job gets done</h3>
+          <p>We get on with the digging, grading and clean-up, and leave the site ready for the next stage of your job.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- details -->
+  <section style="padding-top:0" aria-labelledby="details-heading">
+    <div class="wrap">
+      <h2 id="details-heading">The details</h2>
+      <p class="section-lede">The practical bits, in one place.</p>
+      <div class="details">
+        <dl>
+          <div class="row">
+            <dt>Where we work</dt>
+            <dd>Toowoomba, Highfields and the Lockyer Valley<span>Domestic, commercial and civil jobs across the greater Toowoomba area.</span></dd>
+          </div>
+          <div class="row">
+            <dt>QBCC licence</dt>
+            <dd>No. 15156048<span>As listed for Brasha Earthworks.</span></dd>
+          </div>
+          <div class="row">
+            <dt>Hours</dt>
+            <dd>7am to 6pm<span>Seven days, as listed. Ring first for urgent work.</span></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-teeth teeth" aria-hidden="true">
+    <svg viewBox="0 0 1200 20" preserveAspectRatio="none" focusable="false">
+      <defs>
+        <pattern id="bucketTeethFoot" width="36" height="20" patternUnits="userSpaceOnUse">
+          <path d="M5 0h24l-6 20H11z" fill="#ffc61a"/>
+        </pattern>
+      </defs>
+      <rect width="1200" height="20" fill="url(#bucketTeethFoot)"/>
+    </svg>
+  </div>
+  <div class="wrap foot-in">
+    <div class="foot-logo">
+      <img src="assets/brasha-logo.png" alt="Brasha Earthworks logo" width="750" height="588">
+    </div>
+    <h2>Tell us about your job.</h2>
+    <p class="section-lede">A pad to cut, a trench to dig, a driveway to grade, or a machine with an operator for the week. Ring, or send an email, and we will talk it through.</p>
+    <div class="cta-row">
+      <a class="btn btn-sun" href="tel:+61429867881">Call 0429 867 881</a>
+      <a class="btn btn-ghost" href="mailto:david@brasha.com.au?subject=Earthworks%20job%20enquiry">david@brasha.com.au</a>
+    </div>
+    <div class="foot-meta">
+      <span>Brasha Earthworks</span>
+      <span>Toowoomba, Highfields and the Lockyer Valley</span>
+      <span>QBCC Licence No. 15156048</span>
+      <span><a href="tel:+61429867881">0429 867 881</a></span>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "GeneralContractor",
+ "name": "Brasha Earthworks",
+ "telephone": "+61 429 867 881",
+ "email": "david@brasha.com.au",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Cabarlah",
+  "addressRegion": "QLD",
+  "addressCountry": "AU"
+ },
+ "areaServed": [
+  "Toowoomba",
+  "Highfields",
+  "Lockyer Valley"
+ ]
+}
+</script>
+</body>
+</html>
