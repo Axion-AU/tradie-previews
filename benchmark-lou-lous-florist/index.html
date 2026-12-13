@@ -161,9 +161,9 @@ h2 em{font-style:italic;color:var(--wine)}
 .divider::before,.divider::after{content:"";height:1px;background:var(--line);flex:1}
 
 /* ---------- occasion pathways ---------- */
-.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.paths{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--paper);padding:1.6rem 1.7rem;border:1px solid var(--line);border-radius:.5rem}
 .path{
-  background:var(--paper);border:1px solid var(--line);border-radius:.5rem .5rem 3.2rem .5rem;
+  background:transparent;border:none;
   padding:1.8rem 1.7rem 1.6rem;text-decoration:none;color:var(--ink);
   display:flex;flex-direction:column;gap:.7rem;
   transition:transform .25s ease,border-color .25s ease;
@@ -172,7 +172,7 @@ h2 em{font-style:italic;color:var(--wine)}
 .path svg{color:var(--wine)}
 .path h3{font-family:var(--serif);font-size:1.75rem;font-weight:600;color:var(--green);margin:0;line-height:1.1}
 .path p{margin:0;color:#41534a;flex:1}
-.path .go{font-weight:600;color:var(--wine);font-size:.95rem}
+.path .go{font-weight:600;color:var(--wine);font-size:.95rem} .path+.path{border-left:1px solid var(--line);padding-left:1.4rem}
 .path .go::after{content:" →"}
 @media (max-width:900px){.paths{grid-template-columns:1fr}}
 
@@ -182,11 +182,11 @@ h2 em{font-style:italic;color:var(--wine)}
 .lookbook h2 em{color:#e5a58f}
 .lookbook.lookbook .section-intro{color:#cfd8c9}
 .plates{columns:2;column-gap:1.8rem}
-.plate{margin:0 0 2rem;break-inside:avoid}
+.plate{margin:0 0 2rem;break-inside:avoid;background:#f7f2e7;padding:10px 10px 14px;transform:rotate(-1.2deg);box-shadow:0 14px 30px rgba(0,0,0,.28)} .plate:nth-child(even){transform:rotate(1deg)}
 .plate img{width:100%;object-fit:cover;border-radius:.35rem}
 .plate figcaption{
   font-family:var(--serif);font-style:italic;font-size:1.16rem;line-height:1.4;
-  color:#e7dfca;padding:.7rem .2rem 0;max-width:26rem;
+  color:var(--ink);padding:.7rem .2rem 0;max-width:26rem;
 }
 .plate figcaption b{
   font-family:var(--sans);font-style:normal;font-weight:600;font-size:.72rem;
@@ -360,28 +360,16 @@ html.js .reveal.in{opacity:1;transform:none}
     <p class="section-intro">Most enquiries start with a date and a colour in mind. Tell me what the flowers are for, and I&rsquo;ll know what details I need from you.</p>
     <div class="paths">
       <a class="path reveal" href="#enquire" data-occasion="Wedding">
-        <svg width="34" height="44" viewBox="0 0 34 44" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.6">
-          <path d="M17 42 C17 30 17 22 17 14"/><circle cx="17" cy="9" r="5"/>
-          <path d="M17 26 C11 24 7 20 6 14 M17 30 C23 28 27 24 28 18"/>
-        </svg>
         <h3>Weddings</h3>
         <p>Bouquets for the bride and her party, flowers for the ceremony, and fresh blooms for the cake table. Tell me the date and the venue first. The rest can follow.</p>
         <span class="go">Enquire about a wedding</span>
       </a>
       <a class="path reveal" href="#enquire" data-occasion="Bouquet">
-        <svg width="34" height="44" viewBox="0 0 34 44" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.6">
-          <circle cx="12" cy="10" r="5"/><circle cx="23" cy="8" r="4"/><circle cx="18" cy="17" r="5.5"/>
-          <path d="M15 20 L13 42 M20 21 L21 42 M12 13 L14 42"/>
-        </svg>
         <h3>Bouquets</h3>
         <p>Bouquets for birthdays, thank-yous, or just because. Tell me who it&rsquo;s for and what colours she likes.</p>
         <span class="go">Ask about a bouquet</span>
       </a>
       <a class="path reveal" href="#enquire" data-occasion="Other occasion">
-        <svg width="34" height="44" viewBox="0 0 34 44" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.6">
-          <path d="M17 42 V20"/><path d="M17 20 C17 12 12 8 5 8 C6 16 10 20 17 20 Z"/>
-          <path d="M17 26 C17 18 22 14 29 14 C28 22 24 26 17 26 Z"/>
-        </svg>
         <h3>Other occasions</h3>
         <p>Arrangements for birthdays, anniversaries and the gatherings in between. Made to suit the room, the table or the person they are for.</p>
         <span class="go">Tell me about your occasion</span>

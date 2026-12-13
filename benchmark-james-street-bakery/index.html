@@ -192,10 +192,11 @@
 
   /* hero photo */
   .photo-card figure{
-    margin:0;background:var(--paper);border:2px solid var(--ink);
-    box-shadow:none;
+    margin:0;background:#fbf6ea;border:1px solid rgba(43,33,21,.25);
+    box-shadow:0 10px 24px rgba(43,33,21,.18);
     padding:.7rem .7rem .9rem;border-radius:6px;position:relative;
   }
+  .photo-card figure::before{content:"";position:absolute;top:-.85rem;left:50%;transform:translateX(-50%) rotate(-3deg);width:6rem;height:1.7rem;background:rgba(217,193,140,.55);border-left:1px dashed rgba(43,33,21,.3);border-right:1px dashed rgba(43,33,21,.3);}
   .photo-card figcaption{
     font-family:"Fraunces",serif;font-style:italic;font-size:1.02rem;
     padding:.7rem .2rem 0;color:var(--ink-soft);
@@ -250,7 +251,7 @@
   .street-card p{font-family:"Fraunces",serif;font-style:italic;margin:.9rem 0 0;color:var(--ink-soft)}
 
   /* ---------- order ---------- */
-  .order{background:var(--cream-2);border-top:2px solid var(--ink);padding:clamp(2.5rem,6vw,4.5rem) 0}
+  .find-wheat{display:flex;align-items:center;justify-content:center;color:var(--rust)} .find-wheat svg{width:min(280px,80%);height:auto;opacity:.85} @media (max-width:700px){.find-wheat svg{width:170px}} .order{background:var(--cream-2);border-top:2px solid var(--ink);padding:clamp(2.5rem,6vw,4.5rem) 0}
   .order-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
   .order p{color:var(--ink-soft);max-width:30rem}
   .order .phone-big{
@@ -297,7 +298,7 @@
     .hero-grid,.find-grid,.order-grid{grid-template-columns:1fr}
     .sit-grid{grid-template-columns:1fr}
     .chalk-grid{grid-template-columns:1fr}
-    .photo-card{max-width:26rem}
+    .photo-card{max-width:26rem;transform:rotate(-1.6deg)}
     nav.main ul{gap:.9rem}
   }
   @media (max-width:560px){
@@ -311,6 +312,11 @@
     html{scroll-behavior:auto}
     .btn{transition:none}
   }
+
+  .order-note{position:relative;background:#fbf6ea;border:1px solid rgba(43,33,21,.25);box-shadow:0 8px 20px rgba(43,33,21,.16);padding:1.1rem 1.2rem 1rem;transform:rotate(-1.2deg);max-width:22rem;margin-top:1.6rem}
+  .order-note::before{content:"";position:absolute;top:-.8rem;left:50%;transform:translateX(-50%) rotate(-3deg);width:5rem;height:1.4rem;background:rgba(217,193,140,.55)}
+  .order-note-text{font-family:"Segoe Print","Bradley Hand",cursive;font-size:1.12rem;line-height:1.5;color:var(--ink);margin:0}
+  .order-note-cap{font-size:.85rem;color:var(--ink-soft);margin:.6rem 0 0}
 </style>
 </head>
 <body>
@@ -416,32 +422,16 @@
       <p class="intro">James Street Bakery runs as a bakery counter, a sit-down café and a takeaway spot under one roof.</p>
       <div class="sit-grid">
         <article class="sit">
-          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
-            <path d="M8 28 C8 18 20 12 32 20 C44 12 56 18 56 28 C56 36 48 40 40 40 L24 40 C16 40 8 36 8 28 Z"/>
-            <path d="M22 22 L26 30 M32 20 L35 29 M42 22 L45 30"/>
-            <path d="M14 46 H50 M18 52 H46"/>
-          </svg>
           <span class="num" aria-hidden="true">01</span>
           <h3>The bakery counter</h3>
           <p>A French-inspired counter with baguettes, tarts and jams ready to wrap up. Take bread home, or a tart with your coffee.</p>
         </article>
         <article class="sit">
-          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
-            <path d="M12 26 H46 C50 26 52 30 52 34 C52 42 44 46 34 46 H24 C16 44 12 38 12 30 Z"/>
-            <path d="M52 30 C57 31 58 38 52 40"/>
-            <path d="M20 18 C18 14 22 12 20 8 M30 18 C28 14 32 12 30 8 M40 18 C38 14 42 12 40 8"/>
-            <path d="M14 52 H50"/>
-          </svg>
           <span class="num" aria-hidden="true">02</span>
           <h3>Sit down at a table</h3>
           <p>The café side of the shop. Eggs on sourdough, poached eggs, French toast and avocado toast, served at a table inside with coffee or tea.</p>
         </article>
         <article class="sit">
-          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
-            <path d="M16 22 H48 L52 54 H12 Z"/>
-            <path d="M24 22 V18 C24 12 40 12 40 18 V22"/>
-            <path d="M24 34 H40 M24 42 H36"/>
-          </svg>
           <span class="num" aria-hidden="true">03</span>
           <h3>Take it away</h3>
           <p>Sandwiches, roast beef and roast vegetable rolls, soups and cold drinks from the counter. Order ahead by phone and the shop can tell you when it will be ready.</p>
@@ -462,24 +452,16 @@
           <a class="biglink" href="https://www.google.com/maps/search/?api=1&amp;query=James+Street+Bakery+10+James+Street+Geelong+VIC+3220" target="_blank" rel="noopener"><span>Get directions</span><span class="hint">Open in Google Maps</span></a>
         </div>
       </div>
-      <div class="street-card">
-        <svg viewBox="0 0 480 300" role="img" aria-label="Illustration of a James Street sign in Geelong, with a rising sun and rooftops">
-          <rect x="228" y="52" width="10" height="228" fill="currentColor"/>
-          <rect x="228" y="240" width="10" height="10" fill="currentColor"/>
-          <g>
-            <rect x="88" y="36" width="304" height="64" rx="8" fill="#f4e7d2" stroke="currentColor" stroke-width="6"/>
-            <text x="240" y="79" text-anchor="middle" font-family="Fraunces, serif" font-weight="900" font-size="25" fill="currentColor" letter-spacing="2">JAMES STREET</text>
-            <rect x="182" y="108" width="116" height="30" rx="6" fill="#f4e7d2" stroke="currentColor" stroke-width="4"/>
-            <text x="240" y="130" text-anchor="middle" font-family="Work Sans, sans-serif" font-weight="700" font-size="16" fill="currentColor" letter-spacing="4">GEELONG</text>
-          </g>
-          <circle cx="392" cy="176" r="26" fill="none" stroke="currentColor" stroke-width="5"/>
-          <path d="M392 138 V126 M392 226 V214 M354 176 H342 M442 176 H430 M365 149 L356 140 M428 212 L419 203 M419 149 L428 140 M356 212 L365 203" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-          <path d="M24 280 L110 228 L196 280 Z M150 280 L236 214 L322 280 Z M300 280 L386 232 L472 280 Z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/>
-          <path d="M0 280 H480" stroke="currentColor" stroke-width="5"/>
-        </svg>
-        
-      </div>
-    </div>
+      
+    <div class="find-wheat" aria-hidden="true"><svg class="wheat" viewBox="0 0 48 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+              <path d="M24 92 V18"/>
+              <path d="M24 30 C14 28 9 20 10 10 C19 13 24 20 24 30 Z"/>
+              <path d="M24 30 C34 28 39 20 38 10 C29 13 24 20 24 30 Z"/>
+              <path d="M24 52 C14 50 9 42 10 32 C19 35 24 42 24 52 Z"/>
+              <path d="M24 52 C34 50 39 42 38 32 C29 35 24 42 24 52 Z"/>
+              <path d="M24 72 C15 70 11 63 12 54 C20 57 24 63 24 72 Z"/>
+              <path d="M24 72 C33 70 37 63 36 54 C28 57 24 63 24 72 Z"/>
+            </svg></div></div>
   </section>
 
   <section class="order" id="pre-order" aria-labelledby="order-heading">
@@ -488,6 +470,10 @@
         <h2 id="order-heading">Pre-order</h2>
         <p>Tell us what you are after and whether you will sit down or take it away.</p>
         <a class="phone-big" href="tel:+61352213909">(03) 5221 3909</a>
+        <div class="order-note">
+          <p class="order-note-text">&ldquo;Saturday &mdash; two baguettes and a flat white, please. Pickup about 9.30.&rdquo;</p>
+          <p class="order-note-cap">An example note, taped up where the orders go.</p>
+        </div>
       </div>
       <div>
         <!-- Owner hand-off: submits by email to the bakery's published inbox. Point the action at a real ordering endpoint when one exists. -->
