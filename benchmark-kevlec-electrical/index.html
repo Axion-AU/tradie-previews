@@ -113,6 +113,7 @@
   }
   .skip:focus{left:12px;top:12px}
   .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .sc-note{font-size:.92rem;color:var(--amber-dark);margin:0 0 10px}
   .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
 
   /* ---------- header ---------- */
@@ -124,7 +125,7 @@
   .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
   .brand svg{flex:none}
   .brand .bname{font-weight:800;letter-spacing:.02em;font-size:19px;line-height:1.05;text-transform:uppercase}
-  .brand .bsub{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:10px;letter-spacing:.18em;color:var(--amber);text-transform:uppercase;margin-top:3px}
+  .brand .bsub{display:block;font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:12px;letter-spacing:.18em;color:var(--amber);text-transform:uppercase;margin-top:3px}
   nav.main{margin-left:auto}
   nav.main ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
   nav.main a{
@@ -148,9 +149,7 @@
     .brand{gap:9px}
     .brand svg{width:28px;height:28px}
     .brand .bname{font-size:15px}
-    .brand .bsub{font-size:9px;letter-spacing:.12em}
-    .spec-strip{gap:14px;font-size:11px}
-  }
+    .brand .bsub{font-size:11px;letter-spacing:.12em}  }
 
   /* ---------- hero ---------- */
   .hero{
@@ -162,12 +161,7 @@
     display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
     gap:48px;padding:64px 0 56px;align-items:start;
   }
-  @media (max-width:920px){.hero-grid{grid-template-columns:1fr;padding-top:44px}}
-  .eyebrow{
-    font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;
-    letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0 0 18px;
-  }
-  h1{
+  @media (max-width:920px){.hero-grid{grid-template-columns:1fr;padding-top:44px}}  h1{
     font-size:clamp(36px,4.6vw,58px);line-height:1.04;font-weight:800;
     letter-spacing:-.015em;margin:0 0 20px;text-transform:none;
   }
@@ -181,24 +175,18 @@
   .btn-solid{background:var(--amber);color:var(--graphite)}
   .btn-solid:hover{background:transparent;color:var(--amber)}
   .btn-ghost{color:var(--paper);border-color:var(--line-dark)}
-  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
-  .spec-strip{
-    margin-top:36px;border-top:1px solid var(--line-dark);padding-top:16px;
-    display:flex;gap:28px;flex-wrap:wrap;
-    font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.08em;color:#a9a698;text-transform:uppercase;
-  }
-  .spec-strip b{color:var(--paper);font-weight:600}
+  .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}  .spec-strip b{color:var(--paper);font-weight:600}
   .spec-strip span::before{content:"▸ ";color:var(--amber)}
 
   .figpanel{
     background:var(--paper);color:var(--ink);border-radius:var(--radius);
-    border:1px solid #000;box-shadow:10px 10px 0 var(--amber);
+    border:1px solid #000;box-shadow:none;
   }
   .fighead{
     display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     padding:12px 16px;border-bottom:1px solid var(--line-light);
     font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;
-    letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);
+    color:var(--ink-soft);
   }
   .fighead .fig-no{color:var(--amber-dark)}
   .figbody{
@@ -216,7 +204,7 @@
 
   /* ---------- modules ---------- */
   main{background:var(--paper);color:var(--ink)}
-  section.module{border-bottom:3px solid var(--graphite);padding:0}
+  section.module{padding:0}
   .mod-inner{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0}
   @media (max-width:760px){.mod-inner{grid-template-columns:1fr}}
   .mod-rail{
@@ -227,11 +215,6 @@
     font-family:"IBM Plex Mono",monospace;font-size:44px;font-weight:600;line-height:1;
     color:transparent;-webkit-text-stroke:1.5px var(--graphite);
   }
-  .mod-tag{
-    display:block;margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:11px;
-    font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber-dark);
-    border:1px solid var(--amber-dark);border-radius:2px;padding:4px 8px;width:fit-content;
-  }
   .mod-body{padding:44px 0 48px 44px}
   @media (max-width:760px){.mod-body{padding:24px 0 40px}}
   h2{font-size:clamp(27px,3.2vw,38px);line-height:1.12;font-weight:800;letter-spacing:-.01em;margin:0 0 14px}
@@ -239,8 +222,7 @@
   .cols{display:grid;grid-template-columns:1fr 1fr;gap:36px;max-width:920px}
   @media (max-width:760px){.cols{grid-template-columns:1fr}}
   .cols h3{
-    font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.14em;
-    text-transform:uppercase;margin:0 0 12px;color:var(--graphite);
+    font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;margin:0 0 12px;color:var(--graphite);
   }
   .steps{list-style:none;margin:0;padding:0;counter-reset:step}
   .steps li{
@@ -253,7 +235,7 @@
   }
   .steps li b{color:var(--ink);font-weight:700}
   .note{
-    border-left:4px solid var(--amber);background:var(--paper-2);
+    background:var(--paper-2);
     padding:14px 18px;font-size:15.5px;color:var(--ink-soft);max-width:38em;margin-top:26px;
   }
   .note b{color:var(--ink)}
@@ -285,9 +267,8 @@
   .sc-actions .btn{padding:12px 20px;font-size:15px}
 
   /* ---------- landlord band ---------- */
-  .landlord{background:var(--graphite);color:var(--paper);border-bottom:3px solid var(--graphite);padding:56px 0}
-  .landlord .eyebrow{margin-bottom:10px}
-  .landlord h2{color:#fff}
+  .landlord{background:var(--graphite);color:var(--paper);padding:56px 0}
+  .landlord  .landlord h2{color:#fff}
   .landlord p{color:#b9b6aa;max-width:44em;font-size:17px}
   .landlord p b{color:#fff}
   .landlord .btn{margin-top:10px}
@@ -297,8 +278,8 @@
   .quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--graphite);border-radius:var(--radius);overflow:hidden;margin-top:30px}
   @media (max-width:820px){.quote-grid{grid-template-columns:1fr}}
   .qstep{padding:26px 24px 30px;background:#fff}
-  .qstep + .qstep{border-left:2px solid var(--graphite)}
-  @media (max-width:820px){.qstep + .qstep{border-left:none;border-top:2px solid var(--graphite)}}
+  
+  @media (max-width:820px){.qstep + .qstep{border-left:none}}
   .qstep .qn{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:13px;letter-spacing:.12em;color:var(--amber-dark)}
   .qstep h3{font-size:20px;font-weight:800;margin:10px 0 10px}
   .qstep p{margin:0;color:var(--ink-soft);font-size:15.5px}
@@ -321,7 +302,7 @@
   details p{margin:0 0 20px;color:var(--ink-soft);font-size:16px;max-width:44em}
 
   /* ---------- footer ---------- */
-  footer{background:var(--graphite);color:var(--paper);padding:56px 0 0;border-top:6px solid var(--amber)}
+  footer{background:var(--graphite);color:var(--paper);padding:56px 0 0}
   .foot-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:40px}
   @media (max-width:820px){.foot-grid{grid-template-columns:1fr}}
   footer h2{font-size:26px;color:#fff;margin-bottom:12px}
@@ -332,8 +313,7 @@
   }
   .foot-phone:hover{text-decoration:underline;text-underline-offset:5px}
   footer h3{
-    font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.16em;
-    text-transform:uppercase;color:var(--amber);margin:0 0 14px;
+    font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--amber);margin:0 0 14px;
   }
   footer ul{list-style:none;margin:0;padding:0}
   footer li{margin:0 0 9px}
@@ -342,7 +322,7 @@
   .legal{
     margin-top:48px;border-top:1px solid var(--line-dark);padding:18px 0 22px;
     display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-    font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.06em;color:#8f8c7f;
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:#8f8c7f;
   }
 </style>
 </head>
@@ -373,18 +353,12 @@
 <div class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Electrician · Thornbury VIC 3071</p>
-      <h1>Switchboards, safety checks and air conditioning, <span class="amber">done properly and tested.</span></h1>
-      <p class="lede">Kevlec Electrical Contractors works on homes and businesses around Thornbury. If your board is old, your safety switch trips, or a new air conditioner needs proper power behind it, start here.</p>
+      <h1>Electrical work done to spec.</h1>
+      <p class="lede">We look after homes and businesses locally. If your board's old, your safety switch keeps tripping, or you need proper power behind a new air conditioner, start here.</p>
       <div class="hero-actions">
         <a class="btn btn-solid" href="tel:+61370146342">Call (03) 7014 6342</a>
         <a class="btn btn-ghost" href="#safety-check">Run the self-check</a>
       </div>
-      <p class="spec-strip" aria-label="Quick facts">
-        <span>Based <b>Thornbury 3071</b></span>
-        <span><b>Residential + commercial</b></span>
-        <span>Ring <b>(03) 7014 6342</b></span>
-      </p>
     </div>
 
     <figure class="figpanel" style="margin:0">
@@ -462,7 +436,6 @@
     <div class="wrap mod-inner">
       <div class="mod-rail">
         <div class="mod-no" aria-hidden="true">01</div>
-        <span class="mod-tag">Safety checks</span>
       </div>
       <div class="mod-body">
         <h2 id="h-safety">Electrical safety checks</h2>
@@ -472,7 +445,7 @@
             <h3>What a check involves</h3>
             <ol class="steps">
               <li><b>Open up the switchboard.</b> Look at the protection fitted, the condition of the wiring, and whether circuits are labelled.</li>
-              <li><b>Test the safety switches.</b> Press the test button, then confirm each RCD actually trips. If an RCD does not trip, it needs attention before it can be relied on.</li>
+              <li><b>Test the safety switches.</b> Press the test button, then confirm each RCD actually trips. If an RCD doesn't trip, it needs attention before it can be relied on.</li>
               <li><b>Check breakers and loads.</b> Match breaker sizes to the cable they protect, and look for circuits carrying more than they should.</li>
               <li><b>Inspect what you can reach.</b> Power points, switches and visible cable for damage, heat marks or DIY repairs.</li>
               <li><b>Put it in plain words.</b> A safety check should set out anything that needs attention, in order of urgency, with what fixing it involves.</li>
@@ -491,13 +464,13 @@
 
         <div class="selfcheck" id="self-check-panel">
           <div class="sc-head">
-            <span class="mono">Self-check · 2 minutes · No booking made</span>
             <h3>Does your switchboard need checking?</h3>
-            <p>Tick anything you can honestly say yes to. This checklist is educational. It cannot tell you whether your switchboard is safe, and it sends nothing anywhere. An in-person inspection is the only way to know that. Use your ticks as a list to read out when you ring.</p>
+            <p class="sc-note">Self-check · 2 minutes · No booking made</p>
+            <p>Tick anything you can honestly say yes to. This checklist is educational. It can't tell you whether your switchboard's safe, and it sends nothing anywhere. An in-person inspection is the only way to know that. Use your ticks as a list to read out when you ring.</p>
           </div>
           <ul class="sc-list" id="scList">
             <li><label><input type="checkbox" data-sc> My board still has ceramic fuses, or I think it might (round fuse carriers, wire you replace by hand).</label></li>
-            <li><label><input type="checkbox" data-sc> I cannot find a safety switch, safety switches cover only part of the house, or I have never pressed the test button.</label></li>
+            <li><label><input type="checkbox" data-sc> I can't find a safety switch, safety switches cover only part of the house, or I have never pressed the test button.</label></li>
             <li><label><input type="checkbox" data-sc> Breakers or safety switches trip a few times a month, or trip as soon as something heavy switches on.</label></li>
             <li><label><input type="checkbox" data-sc> Circuits at the board are unlabelled, or the labels no longer match what they control.</label></li>
             <li><label><input type="checkbox" data-sc> I have added air conditioning, a bigger oven, or other heavy appliances since the board was last looked at.</label></li>
@@ -522,7 +495,6 @@
     <div class="wrap mod-inner">
       <div class="mod-rail">
         <div class="mod-no" aria-hidden="true">02</div>
-        <span class="mod-tag">Switchboard upgrades</span>
       </div>
       <div class="mod-body">
         <h2 id="h-upgrade">Switchboard upgrades</h2>
@@ -558,7 +530,6 @@
     <div class="wrap mod-inner">
       <div class="mod-rail">
         <div class="mod-no" aria-hidden="true">03</div>
-        <span class="mod-tag">Air conditioning</span>
       </div>
       <div class="mod-body">
         <h2 id="h-ac">Air conditioning, wired properly</h2>
@@ -590,7 +561,6 @@
   <!-- Landlords -->
   <section class="landlord" id="landlords" aria-labelledby="h-landlord">
     <div class="wrap">
-      <p class="eyebrow">Landlords &amp; agents</p>
       <h2 id="h-landlord">Rental properties: electrical checks</h2>
       <p>Victorian rentals have minimum standards for electrical safety, including safety switches and periodic electrical safety checks by a licensed electrician. The details and intervals are set by Consumer Affairs Victoria, and they change from time to time. Ring and tell us how many properties you look after and roughly when they were last checked.</p>
       <p>For agents: a check that ends in plain words (what passed, what needs fixing, what can wait) is easier to put in front of an owner than a compliance lecture.</p>
@@ -601,21 +571,17 @@
   <!-- How to get a quote -->
   <section class="quote" aria-labelledby="h-quote">
     <div class="wrap">
-      <p class="eyebrow" style="color:var(--amber-dark)">Getting started</p>
       <h2 id="h-quote">How to get a quote</h2>
       <div class="quote-grid">
         <div class="qstep">
-          <span class="qn">STEP 01</span>
           <h3>Ring and describe the job</h3>
           <p><a href="tel:+61370146342">(03) 7014 6342</a>, or email <a href="mailto:office@kevlec.com.au">office@kevlec.com.au</a>. "The safety switch trips when the dryer runs" is a perfectly good starting point. So is "I think I have fuses".</p>
         </div>
         <div class="qstep">
-          <span class="qn">STEP 02</span>
           <h3>Send a photo of the board</h3>
           <p>Open the switchboard door and take a clear photo, labels if any. It helps us talk capacity and protection before anyone picks up a tool. If the board smells hot or buzzes, skip the photo and ring first.</p>
         </div>
         <div class="qstep">
-          <span class="qn">STEP 03</span>
           <h3>Get the scope in writing</h3>
           <p>Ask for the work, the order of jobs and the price in writing before work starts. If a safety check turns up a bigger issue, you hear about it with options attached, rather than as a surprise on the invoice.</p>
         </div>
@@ -678,7 +644,7 @@
       </div>
     </div>
     <div class="legal">
-      <span>KEVLEC ELECTRICAL CONTRACTORS · THORNBURY VIC 3071</span>
+      <span>Kevlec Electrical Contractors · Thornbury VIC 3071</span>
     </div>
   </div>
 </footer>
