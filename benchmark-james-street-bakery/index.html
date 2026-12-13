@@ -114,7 +114,7 @@
 
   /* ---------- hero ---------- */
   .hero{padding:clamp(2rem,5vw,3.75rem) 0 clamp(2.25rem,5vw,4rem);overflow:hidden}
-  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:stretch}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
   .eyebrow{
     font-weight:700;letter-spacing:.16em;text-transform:uppercase;
     font-size:.8rem;color:var(--rust-deep);margin:0 0 .9rem;
@@ -186,9 +186,9 @@
   .board-foot{margin:1.15rem 0 0;font-size:.88rem;color:rgba(250,241,227,.78);border-top:1px solid rgba(250,241,227,.25);padding-top:.8rem}
   .board-foot a{color:var(--butter-light);font-weight:700}
   .hero-grid>div:last-child{display:flex}
-  .board{flex:1;display:flex;flex-direction:column}
-  .panel{flex:1;display:flex;flex-direction:column}
-  .board-list{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+  .board{display:flex;flex-direction:column}
+  .panel{display:flex;flex-direction:column}
+  .board-list{display:flex;flex-direction:column;justify-content:flex-start;gap:.35rem}
   .board-foot{margin-top:auto}
 
   /* hero photo */
@@ -332,6 +332,7 @@
   @media (max-width:560px){
     .choice-row{grid-template-columns:1fr}
     .site-bar{flex-wrap:wrap}
+    .site-bar .btn{flex:1 1 100%;text-align:center}
     nav.main{margin-left:0}
     .chalk-group ul{columns:1}
   }
@@ -367,7 +368,7 @@
     <div class="wrap hero-grid">
       <div class="reveal">
         <p class="eyebrow">French-inspired bakery and café · Geelong</p>
-        <h1>French-inspired bakery and café on James Street, Geelong — <em>baguettes, coffee and breakfast,</em> dine in or take away.</h1>
+        <h1>Baguettes out of the oven, <em>coffee on the counter,</em> and tables waiting inside.</h1>
         <p class="lede">James Street Bakery sits on James Street in Geelong. <strong>Come in for breakfast at a table</strong>, or take something from the counter and eat it on the way.</p>
         <div class="hero-ctas">
           <a class="btn" href="tel:+61352213909">Call to order ahead</a>
@@ -489,58 +490,6 @@
     </div>
   </section>
 
-  <section class="chalk dark" aria-labelledby="chalk-heading">
-    <div class="wrap">
-      <p class="eyebrow">From the counter</p>
-      <h2 id="chalk-heading">What we make</h2>
-      <p class="leadline">It changes with the day, so the board in the shop has the final word.</p>
-      <div class="chalk-grid">
-        <div class="chalk-group">
-          <h3>Bakery counter</h3>
-          <ul>
-            <li>Baguette</li>
-            <li>Tarts</li>
-            <li>Jams</li>
-            <li>Fruit Toasts</li>
-          </ul>
-        </div>
-        <div class="chalk-group">
-          <h3>Breakfast, at a table</h3>
-          <ul>
-            <li>Breaky Rolls</li>
-            <li>Eggs on Sourdough</li>
-            <li>Poached Eggs</li>
-            <li>French Toast</li>
-            <li>Avocado Toast</li>
-            <li>Corn Fritters</li>
-          </ul>
-        </div>
-        <div class="chalk-group">
-          <h3>Sandwiches and soups</h3>
-          <ul>
-            <li>Sandwiches</li>
-            <li>Pastrami Reuben</li>
-            <li>Roast Beef</li>
-            <li>Roast Vegetables</li>
-            <li>Soups</li>
-            <li>Chili</li>
-          </ul>
-        </div>
-        <div class="chalk-group">
-          <h3>To drink</h3>
-          <ul>
-            <li>Coffee</li>
-            <li>Short Macchiato</li>
-            <li>Tea</li>
-            <li>Cold Drinks</li>
-            <li>Soft Drinks</li>
-          </ul>
-        </div>
-      </div>
-      <p class="chalk-foot">Want to check what is on today, or put something aside? Call <a href="tel:+61352213909">(03) 5221 3909</a>.</p>
-    </div>
-  </section>
-
   <section class="find" id="find-us" aria-labelledby="find-heading">
     <div class="wrap find-grid">
       <div>
@@ -583,9 +532,9 @@
         <a class="phone-big" href="tel:+61352213909">(03) 5221 3909</a>
       </div>
       <div>
-        <!-- Owner: point this form at your real inbox or ordering endpoint by setting the action attribute. -->
-        <p>To order now, call (03) 5221 3909. (Online ordering isn't set up yet.)</p>
-        <form class="order-form" id="order-form" method="post" action="#pre-order">
+        <!-- Owner hand-off: submits by email to the bakery's published inbox. Point the action at a real ordering endpoint when one exists. -->
+        <p>Fill this in and it opens an email to the bakery with your note ready to send, or just call <a href="tel:+61352213909">(03) 5221 3909</a>. We don't take payment online.</p>
+        <form class="order-form" id="order-form" method="post" action="mailto:jamesstreetcafe@bigpond.com" enctype="text/plain">
           <div class="choice-row">
             <div class="field">
               <label for="f-name">Your name</label>
@@ -609,7 +558,7 @@
             <label for="f-note">Anything else <span class="opt">(optional)</span></label>
             <textarea id="f-note" name="note" placeholder="e.g. ready by 9, coffee with that"></textarea>
           </div>
-          <button class="btn" type="submit">Leave a pre-order note</button>
+          <button class="btn" type="submit">Email this pre-order</button>
           <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
         </form>
       </div>
@@ -664,15 +613,20 @@
       });
     });
 
-    // Pre-order form is a front-end mock in this benchmark build.
+    // Pre-order form opens a pre-filled email to the bakery's published inbox.
     var form = document.getElementById('order-form');
     var status = document.getElementById('form-status');
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var name = document.getElementById('f-name').value.trim().split(' ')[0];
-      status.textContent = 'Thanks' + (name ? ', ' + name : '') + '. This form doesn't send yet, so please call (03) 5221 3909 to order.';
+      var lines = [];
+      ['f-name', 'f-phone', 'f-mode', 'f-note'].forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el && el.value.trim()) lines.push(el.previousElementSibling ? el.previousElementSibling.textContent.replace(/\s*\(optional\).*$/, '').trim() + ': ' + el.value.trim() : el.value.trim());
+      });
+      status.textContent = 'Opening your email app with your pre-order note addressed to the bakery. Prefer to talk it through? Call (03) 5221 3909.';
       status.hidden = false;
       status.focus();
+      window.location.href = 'mailto:jamesstreetcafe@bigpond.com?subject=' + encodeURIComponent('Pre-order — James Street Bakery') + '&body=' + encodeURIComponent(lines.join('\n'));
     });
   })();
 </script>
