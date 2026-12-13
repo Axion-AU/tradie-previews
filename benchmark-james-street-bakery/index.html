@@ -670,4 +670,11 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = document.getElementById('f-name').value.trim().split(' ')[0];
-      status.textContent = 'Thanks' + (name ? ', ' + name : '') + '. This form doesn't send yet, so please call (03) 5221 3909 to order.
+      status.textContent = 'Thanks' + (name ? ', ' + name : '') + '. This form doesn't send yet, so please call (03) 5221 3909 to order.';
+      status.hidden = false;
+      status.focus();
+    });
+  })();
+</script>
+</body>
+</html>
